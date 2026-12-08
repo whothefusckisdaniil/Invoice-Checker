@@ -1,0 +1,934 @@
+Клиент,Менеджер,Валюта,Метод перевода,Коммисия на перевод,Накопления,Наш дедакшн,Сумма,Ошибка,Статус
+Breakpoint SIA,Daniil Reznikov,USD,Local from Payset {UAE},0,0,0,"85208,64",Создастся Инвойс,FALSE
+Maksym Sierkov,Aisultan Sultangaliyev,USD,SWIFT from WIO {UAE},"21,3",0,0,"1412,18",Создастся Инвойс,FALSE
+Akipress,Aisultan Sultangaliyev,USD,SWIFT from ADIB {UAE},0,0,0,"297,54",Не достиг лимита,FALSE
+ФОП ГОРБАЧОВ Сергей,Daniil Reznikov,USD,SWIFT from ADIB {UAE},15,0,0,"1040,11",Создастся Инвойс,FALSE
+Marketplace LLC,Yevgeniy Permyakov,USD,SWIFT from ADIB {UAE},0,"5,18",0,"5,18",Не достиг лимита,FALSE
+Kolomiiets Andrii,Aizhan Zhussupova,USD,Payoneer to Payoneer {UAE},0,3,0,3,Не достиг лимита,FALSE
+Mishchenko Oleksii,Yevgeniy Permyakov,USD,USD,0,"50,18",0,"50,18",Не достиг лимита,FALSE
+Pomazan Alina,Yevgeniy Permyakov,USD,USD,"1,56",0,0,"29,55",Не достиг лимита,FALSE
+Mukhamedov Samadjon,Aizere Nureken,USD,Local from Payset {UAE},0,"1,78",0,"2,28",Не достиг лимита,FALSE
+Makarchuk Anastasia,Yevgeniy Permyakov,USD,USD,"0,06","79,05",0,"80,11",Не достиг лимита,FALSE
+Brusniak Andrii,Yevgeniy Permyakov,USD,USD,"0,98","137,38",0,"155,97",Создастся Инвойс,FALSE
+Lapenko Andrii,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,01","38,35",0,"39,43",Не достиг лимита,FALSE
+Zomkovskyi Andrii,Saniya Berzhanova,USD,Payoneer to Payoneer {UAE},0,"2,67",0,"2,67",Не достиг лимита,FALSE
+Kravchenko Andriy,Sanzhar Maidan,USD,Payoneer to Payoneer {UAE},0,"0,46",0,"0,46",Не достиг лимита,FALSE
+Usov Anton,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,02","137,64",0,"139,4",Не достиг лимита,FALSE
+BULANA NATALIIA,Aisultan Sultangaliyev,USD,USD,"1,77",0,0,"33,59",Не достиг лимита,FALSE
+Bolybik Volodymyr,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"40,02",0,"40,02",Не достиг лимита,FALSE
+Bulat Dmytro,Aizere Nureken,USD,SWIFT from WIO {UAE},"21,3",0,0,"723,94",Создастся Инвойс,FALSE
+Khanin Dmytro,Anastasia Bulgakova,USD,SWIFT from Payset {UAE},30,0,0,"1306,31",Создастся Инвойс,FALSE
+Kokot Dmytro,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"72,96",0,"72,96",Не достиг лимита,FALSE
+Dyakova Kateryna,Daniil Reznikov,USD,Payoneer to Payoneer {UAE},"3,48","183,33",0,"227,94",Создастся Инвойс,FALSE
+Siur Hanna,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,19",0,0,"18,38",Не достиг лимита,FALSE
+Iesipovych Ievgen,Anastasia Bulgakova,USD,Payoneer to Payoneer {UAE},0,"1,52",0,"1,52",Не достиг лимита,FALSE
+Balabai Ihor,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,06","49,95",0,"56,09",Не достиг лимита,FALSE
+Podolska Iryna,Akzhan Abdullina,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Opanashchuk Iryna,Aizhan Zhussupova,USD,Payoneer to Payoneer {UAE},0,"0,23",0,"0,23",Не достиг лимита,FALSE
+Kirdin Andrii,Yevgeniy Permyakov,USD,SWIFT from WIO {UAE},"21,3","303,17",0,"693,75",Создастся Инвойс,FALSE
+Bazhan Maksym,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,06","32,5",0,"38,41",Не достиг лимита,FALSE
+Karanda Maksym,Sanzhar Maidan,USD,Payoneer to Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Maistrenko Mykhailo,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"140,53",0,"140,53",Не достиг лимита,FALSE
+Kurilko Nataliia,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Tarasov Oleksii,Akzhan Abdullina,USD,Payoneer to Payoneer {UAE},0,"76,78",0,"76,78",Не достиг лимита,FALSE
+Sukhariev Oleh,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"32,87",0,"32,87",Не достиг лимита,FALSE
+Haidash Oleksandr,Yevgeniy Permyakov,USD,USD,"0,01","13,14",0,"13,4",Не достиг лимита,FALSE
+Sazhnyev Oleksandr,Yevgeniy Permyakov,USD,USD,0,"0,09",0,"0,13",Не достиг лимита,FALSE
+Pavel Voronchikhin,Yevgeniy Permyakov,USD,USD,0,"0,01",0,"0,01",Не достиг лимита,FALSE
+Yakovenko Roman,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,04","97,51",0,"101,61",Не достиг лимита,FALSE
+Piskovetskyi Ruslan,Saniya Berzhanova,USD,Payoneer to Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Espikon_Trading_Limited,Yevgeniy Permyakov,USD,Local from Payset {UAE},0,0,0,"67,23",Не достиг лимита,FALSE
+Bielov Serhii,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"125,73",0,"125,73",Не достиг лимита,FALSE
+Biloshytskyi Serhii,Yevgeniy Permyakov,USD,USD,"7,51",0,0,"142,7",Создастся Инвойс,FALSE
+Balazanov Vadym,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,01","25,4",0,"26,62",Не достиг лимита,FALSE
+Buria Vitalii,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"10,41",0,"10,5",Не достиг лимита,FALSE
+Reva Vitalii,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"11,21",0,"11,21",Не достиг лимита,FALSE
+Yezhenova Karlygash,Daniil Reznikov,USD,SWIFT from ADIB {UAE},0,"155,53",0,"155,53",Не достиг лимита,FALSE
+Abdulin Timur,Yevgeniy Permyakov,USD,SWIFT from ADIB {UAE},0,"118,07",0,"118,08",Не достиг лимита,FALSE
+Krenytskyi Oleksandr,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"27,25",0,"27,25",Не достиг лимита,FALSE
+Shaida Oleksandr,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"4,33","143,74",0,"272,44",Создастся Инвойс,FALSE
+Bachkovska Nataliia,Yevgeniy Permyakov,USD,USD,"0,8","66,34",0,"81,61",Не достиг лимита,FALSE
+Bielimov Oleksandr,Yevgeniy Permyakov,USD,USD,"0,99","68,5",0,"87,27",Не достиг лимита,FALSE
+Bielousov Serhii,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"35,53",0,"35,89",Не достиг лимита,FALSE
+Bohorada Volodymyr,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"4,3",0,"4,3",Не достиг лимита,FALSE
+Panenko Viktor,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"95,04",0,"95,53",Не достиг лимита,FALSE
+Zhovtok Volodymyr,Yevgeniy Permyakov,USD,USD,"1,15","41,65",0,"63,56",Не достиг лимита,FALSE
+Holosenina Daria,Aisultan Sultangaliyev,USD,Payoneer to Payoneer {UAE},0,"162,97",0,"162,97",Создастся Инвойс,FALSE
+Gomechko Alexandr,Aizhan Zhussupova,USD,SWIFT from Payoneer {UAE},0,"16,62",0,"16,62",Не достиг лимита,FALSE
+Demchyna Denys,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"65,52",0,"65,7",Не достиг лимита,FALSE
+Denysenko Vsevolod,Aizere Nureken,USD,Local from Payset {UAE},0,"141,46",0,"188,8",Создастся Инвойс,FALSE
+Mazaikhin Dmytro,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,01","140,01",0,"140,9",Не достиг лимита,FALSE
+Kondratov Vladislav,Akzhan Abdullina,USD,Payoneer to Payoneer {UAE},0,"26,19",0,"26,19",Не достиг лимита,FALSE
+Kochetkov Vitalii,Hakim Gainiuly,USD,SWIFT from Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Stanislav Haievskyi,Sanzhar Maidan,USD,USD,0,"23,75",0,"23,75",Не достиг лимита,FALSE
+Lohvinenko Viktoriia,Yevgeniy Permyakov,USD,USD,"0,01","77,65",0,"77,89",Не достиг лимита,FALSE
+Fomochkin Maksim,Yevgeniy Permyakov,USD,USD,0,"35,44",0,"35,44",Не достиг лимита,FALSE
+Filatova Alina,Daniil Reznikov,USD,USD,0,"53,96",0,"53,96",Не достиг лимита,FALSE
+Stepushyn Oleksandr,Yevgeniy Permyakov,USD,USD,0,"1,57",0,"1,57",Не достиг лимита,FALSE
+Rusanov Serhii,Yevgeniy Permyakov,USD,USD,"0,34","89,16",0,"95,64",Не достиг лимита,FALSE
+Kistin Roman,Aisultan Sultangaliyev,USD,SWIFT from Payset {UAE},30,0,0,"3647,03",Создастся Инвойс,FALSE
+Parfentiev Olexandr,Anastasia Bulgakova,USD,USD,"22,49",0,0,"427,39",Создастся Инвойс,FALSE
+"""Akchabar Media"" LLC",Yevgeniy Permyakov,USD,SWIFT from ADIB {UAE},"41,5","477,79",0,"442,21",Не достиг лимита,FALSE
+Nilov Mikhail,Daniil Reznikov,USD,USD,"288,23",0,0,"6116,96",Создастся Инвойс,FALSE
+Nahornov Vitalii,Yevgeniy Permyakov,USD,USD,"0,36","41,18",0,"47,94",Не достиг лимита,FALSE
+Malinytskyi Dmitro,Sanzhar Maidan,USD,USD,0,"18,71",0,"18,71",Не достиг лимита,FALSE
+Fursov Maksim,Daniil Reznikov,USD,USD,"7,72","125,66",0,"272,26",Создастся Инвойс,FALSE
+Matrosov Daniil,Yevgeniy Permyakov,USD,USD,0,19,0,19,Не достиг лимита,FALSE
+Litvyakov Alexandr,Yevgeniy Permyakov,USD,USD,"0,1","53,32",0,"55,28",Не достиг лимита,FALSE
+Kovalchuk Olga,Yevgeniy Permyakov,USD,USD,0,"1,4",0,"1,4",Не достиг лимита,FALSE
+24.kg,Daniil Reznikov,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+Brovarnik Roman,Anastasia Bulgakova,USD,Payoneer to Payoneer {UAE},"4,99",0,0,"193,52",Создастся Инвойс,FALSE
+Somov Oleg,Daniil Reznikov,USD,USD,"83,08",0,0,"1578,53",Создастся Инвойс,FALSE
+abt.uz,Saniya Berzhanova,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+adyrna.kz,Sanzhar Maidan,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+amma baby,Yevgeniy Permyakov,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+aqparat.info,Aizhan Zhussupova,USD,Нет,0,"4,06",0,"4,06",Не достиг лимита,FALSE
+barometr.kg,Aizhan Zhussupova,USD,Нет,0,"7,57",0,"7,57",Не достиг лимита,FALSE
+bilimdiler.kz,Yevgeniy Permyakov,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+brod.kz,Sanzhar Maidan,USD,Нет,0,"11,61",0,"11,61",Не достиг лимита,FALSE
+businessmir.kz,Yevgeniy Permyakov,USD,Нет,0,"4,58",0,"4,58",Не достиг лимита,FALSE
+fergana.news,Daniil Reznikov,USD,Нет,0,"36,67",0,"36,67",Не достиг лимита,FALSE
+hordiq.uz,Aizere Nureken,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+ifin.kz,Daniil Reznikov,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+infozakon.kz,Amir Askar,USD,Нет,0,"1,18",0,"1,18",Не достиг лимита,FALSE
+ivest.kz,Yevgeniy Permyakov,USD,Нет,0,"30,01",0,"30,01",Не достиг лимита,FALSE
+lada.kz,Sanzhar Maidan,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+matinder.kz,Anastasia Bulgakova,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+mediaworld.kz,Daniil Reznikov,USD,Нет,0,"0,1",0,"0,1",Не достиг лимита,FALSE
+newtimes.kz,Aizhan Zhussupova,USD,Нет,0,"6,59",0,"6,59",Не достиг лимита,FALSE
+pkzsk.info,Sanzhar Maidan,USD,Нет,0,"53,6",0,"53,6",Не достиг лимита,FALSE
+prodengi.kz,Yevgeniy Permyakov,USD,Нет,0,"0,51",0,"0,51",Не достиг лимита,FALSE
+prosports.kz,Sanzhar Maidan,USD,Нет,0,"8,52",0,"8,52",Не достиг лимита,FALSE
+qalampir.uz,Daniil Reznikov,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+sn.kz,Amir Askar,USD,Нет,0,"0,65",0,"0,65",Не достиг лимита,FALSE
+sof.uz,Sanzhar Maidan,USD,Нет,0,"3,39",0,"3,39",Не достиг лимита,FALSE
+stadion.uz,Yevgeniy Permyakov,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+super.kg,Yevgeniy Permyakov,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+turkystan.kz,Daniil Reznikov,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+zharar.com,Sanzhar Maidan,USD,Нет,0,"0,68",0,"0,68",Не достиг лимита,FALSE
+Kateryna Husak,Aisultan Sultangaliyev,USD,USD,"457,14",0,0,"8685,66",Создастся Инвойс,FALSE
+Andrej Pisanyj,Aisultan Sultangaliyev,USD,SWIFT from ADIB {UAE},0,0,0,"13,04",Не достиг лимита,FALSE
+Darina Mysnyk,Aizere Nureken,USD,Payoneer to Payoneer {UAE},"5,01",0,0,"196,48",Создастся Инвойс,FALSE
+OLEKSANDR OBORSKYI,Yevgeniy Permyakov,USD,Local from Payset {UAE},0,"131,08",0,"320,53",Создастся Инвойс,FALSE
+SHKIMBOV VITALII,Yevgeniy Permyakov,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+SHAHOVSKYI ARTEM,Aizere Nureken,USD,SWIFT from Payset {UAE},30,0,0,"1131,84",Создастся Инвойс,FALSE
+Oleksandr Oliinyk,Anastasia Bulgakova,USD,USD,"143,81",0,0,"2732,33",Создастся Инвойс,FALSE
+ANASTASIJA FOKOVA,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"28,1",0,"28,1",Не достиг лимита,FALSE
+DMYTRO OLEFYRENKO,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"20,6",0,"20,6",Не достиг лимита,FALSE
+Aleksandr Dyakov,Daniil Reznikov,USD,Local from Payset {UAE},0,"183,82",0,"243,31",Создастся Инвойс,FALSE
+Omelchenko Taisiya,Akzhan Abdullina,USD,USD,0,"20,19",0,"20,19",Не достиг лимита,FALSE
+Andrey Hetman,Daniil Reznikov,USD,Local from Payset {UAE},0,"2593,34",0,"2607,75",Создастся Инвойс,FALSE
+Shevchenko Alexandr,Sanzhar Maidan,USD,Нет,0,"0,01",0,"0,01",Не достиг лимита,FALSE
+Chigasov Yakov,Sanzhar Maidan,USD,Нет,0,"23,09",0,"23,09",Не достиг лимита,FALSE
+Zubko Sergey,Yevgeniy Permyakov,USD,Нет,0,"93,87",0,"93,9",Не достиг лимита,FALSE
+Pulov Kirill,Amir Askar,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Petrenko Alexandr,Yevgeniy Permyakov,USD,USD,"0,17","52,49",0,"55,71",Не достиг лимита,FALSE
+Iryna Kryshkevych,Aizere Nureken,USD,Payoneer to Payoneer {UAE},"13,3",0,0,"817,88",Создастся Инвойс,FALSE
+Aleksandr Podkovirkin,Aisultan Sultangaliyev,USD,SWIFT from Payset {UAE},0,"47,53",0,"73,5",Не достиг лимита,FALSE
+Elena Maksimova,Yevgeniy Permyakov,USD,USD,"2,74",0,0,"52,09",Не достиг лимита,FALSE
+Падалко Анна,Sanzhar Maidan,USD,Payoneer to Payoneer {UAE},0,"10,81",0,"10,81",Не достиг лимита,FALSE
+Lepskyi Oleg,Sanzhar Maidan,USD,Нет,0,"3,39",0,"3,39",Не достиг лимита,FALSE
+Nemtsova Anastassiya,Irina Kir,USD,Нет,0,"18,85",0,"18,85",Не достиг лимита,FALSE
+Oleksii Oliinyk,Daniil Reznikov,USD,Local from Payset {UAE},0,"0,01",0,"0,01",Не достиг лимита,FALSE
+SERHII KUSHNIRUK,Aizere Nureken,USD,USD,"28,56",0,0,"542,73",Создастся Инвойс,FALSE
+Moskovchuk Vladislav,Yevgeniy Permyakov,USD,Нет,0,"22,95",0,"22,95",Не достиг лимита,FALSE
+Levashov Sergey,Yevgeniy Permyakov,USD,USD,"0,15","7,56",0,"10,46",Не достиг лимита,FALSE
+Shemet Aleksey,Yevgeniy Permyakov,USD,USD,0,"49,58",0,"49,62",Не достиг лимита,FALSE
+Edgar Grigoryan,Sanzhar Maidan,USD,Нет,0,"52,15",0,"52,15",Не достиг лимита,FALSE
+Владимир Влад,Yevgeniy Permyakov,USD,Нет,0,"1,03",0,"1,03",Не достиг лимита,FALSE
+Sergiy Sipko,Amir Askar,USD,Payoneer to Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Butc Nazar,Akzhan Abdullina,USD,Payoneer to Payoneer {UAE},0,"70,56",0,"70,56",Не достиг лимита,FALSE
+Tetiana Sipko,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Kuchma Mikolai,Daniil Reznikov,USD,USD,0,"33,6",0,"33,6",Не достиг лимита,FALSE
+Shevchuk Ruslan,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,01","66,56",0,"67,6",Не достиг лимита,FALSE
+VIKTOR YEREMENKO,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"0,14",0,"0,14",Не достиг лимита,FALSE
+Vladyslav Vovk,Yevgeniy Permyakov,USD,USD,"8,99",0,0,"170,87",Создастся Инвойс,FALSE
+Kolegaev Aleksei,Aizhan Zhussupova,USD,Нет,0,"101,14",0,"101,14",Не достиг лимита,FALSE
+Margarit Olexandr,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"28,19",0,"28,2",Не достиг лимита,FALSE
+Riazantsev Oleksandr,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,04","72,83",0,"76,45",Не достиг лимита,FALSE
+Voinarovsiy Vladimir,Amir Askar,USD,Нет,0,"9,57",0,"9,57",Не достиг лимита,FALSE
+Malikov Volodymyr,Daniil Reznikov,USD,Payoneer to Payoneer {UAE},0,"1,01",0,"1,01",Не достиг лимита,FALSE
+Algash Konstantin,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,03","46,79",0,"49,99",Не достиг лимита,FALSE
+OLEKSII Kurilko,Aisultan Sultangaliyev,USD,SWIFT from Payset {UAE},30,0,0,"248,6",Создастся Инвойс,FALSE
+Olga Pylypenko,Aisultan Sultangaliyev,USD,Payoneer to Payoneer {UAE},"3,65","86,96",0,"148,42",Создастся Инвойс,FALSE
+Yevhenii Kukharenko,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,15","86,33",0,"101,48",Не достиг лимита,FALSE
+azh Андрей,Emil Ponomarev,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+Dubinin Andrii,Aisultan Sultangaliyev,USD,USD,"27,66",0,0,"525,58",Создастся Инвойс,FALSE
+HUBRIIENKO ANDRII,Yevgeniy Permyakov,USD,USD,0,"30,8",0,"30,8",Не достиг лимита,FALSE
+Bunin Alexandr,Yevgeniy Permyakov,USD,USD,0,"111,01",0,"111,01",Не достиг лимита,FALSE
+Vladimir Piskunov,Sanzhar Maidan,USD,Payoneer to Payoneer {UAE},0,"0,75",0,"0,75",Не достиг лимита,FALSE
+Volkov Dmitro,Akzhan Abdullina,USD,Нет,0,"27,51",0,"27,51",Не достиг лимита,FALSE
+Voronin Viktor,Yevgeniy Permyakov,USD,USD,"1,06","135,54",0,"155,76",Создастся Инвойс,FALSE
+Gnatuk Alexandr,Yevgeniy Permyakov,USD,USD,0,"26,57",0,"26,57",Не достиг лимита,FALSE
+Demidenko Stanislav,Yevgeniy Permyakov,USD,USD,"0,04","85,97",0,"86,76",Не достиг лимита,FALSE
+Kozak Mariia,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"70,91",0,"70,91",Не достиг лимита,FALSE
+Dubinin Igor,Daniil Reznikov,USD,USD,"202,68",0,0,"3851,01",Создастся Инвойс,FALSE
+Anatolii Kravchenko,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"15,15",0,"15,15",Не достиг лимита,FALSE
+Roman Makarenok,Aizere Nureken,USD,SWIFT from WIO {UAE},"21,3",0,0,"739,5",Создастся Инвойс,FALSE
+Zelenin Semen,Yevgeniy Permyakov,USD,USD,0,"98,66",0,"98,71",Не достиг лимита,FALSE
+Serhii Lozunko,Daniil Reznikov,USD,SWIFT from Payset {UAE},30,0,0,"983,72",Создастся Инвойс,FALSE
+Zolenko Andrii,Yevgeniy Permyakov,USD,USD,"2,09",0,0,"39,64",Не достиг лимита,FALSE
+Semyonova Elena,Aisultan Sultangaliyev,USD,USD,"11,37",0,0,"216,12",Создастся Инвойс,FALSE
+Serhii Babitskyi,Aizhan Zhussupova,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Zhovtiuk Oleksandr,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"31,24",0,"31,24",Не достиг лимита,FALSE
+Karmanov Gennadii,Yevgeniy Permyakov,USD,USD,"0,01","103,03",0,"103,18",Не достиг лимита,FALSE
+Denis Galchenko,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,2","84,62",0,"104,22",Не достиг лимита,FALSE
+Kachaniuk Mykolai,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"60,05",0,"60,05",Не достиг лимита,FALSE
+Ihor Sherstov,Yevgeniy Permyakov,USD,USD,0,"3,4",0,"3,42",Не достиг лимита,FALSE
+Kiselnikov Igor,Daniil Reznikov,USD,Нет,0,"112,21",0,"112,21",Не достиг лимита,FALSE
+Vitalii Bondarenko,Daniil Reznikov,USD,Local from Payset {UAE},0,0,0,0,Не достиг лимита,FALSE
+SERHEJ HRYNJUK,Saniya Berzhanova,USD,Payoneer to Payoneer {UAE},0,"11,7",0,"11,7",Не достиг лимита,FALSE
+Dmitrijs Verhovskis,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,25","106,11",0,"130,71",Не достиг лимита,FALSE
+Oksana Musiienko,Amir Askar,USD,Payoneer to Payoneer {UAE},0,"45,29",0,"45,29",Не достиг лимита,FALSE
+Volodymyr Hnatyk,Yevgeniy Permyakov,USD,USD,"0,13","75,02",0,"77,4",Не достиг лимита,FALSE
+Dmytro Anikin,Aizere Nureken,USD,USD,"14,07",0,0,"267,25",Создастся Инвойс,FALSE
+Denis Kibardin,Anastasia Bulgakova,USD,Payoneer to Payoneer {UAE},0,"12,27",0,"12,27",Не достиг лимита,FALSE
+Olha Petrus,Daniil Reznikov,USD,Payoneer to Payoneer {UAE},0,"87,03",0,"87,03",Не достиг лимита,FALSE
+Exler,Aisultan Sultangaliyev,USD,SWIFT from WIO {UAE},"21,3",0,0,"650,3",Создастся Инвойс,FALSE
+PE DROZDOVICH VIKTOR,Daniil Reznikov,USD,SWIFT from BCC {UAE},15,0,0,"10120,47",Создастся Инвойс,FALSE
+Zakharenko Oleksandr,Daniil Reznikov,USD,Local from Payset {UAE},0,0,0,"5630,33",Создастся Инвойс,FALSE
+RIDDEC TECHNOLOGYS,Aisultan Sultangaliyev,USD,Local from Payset {UAE},0,"5483,41",0,"5549,27",Создастся Инвойс,FALSE
+ОсОО Ларексон,Daniil Reznikov,USD,SWIFT from ADIB {UAE},0,"-0,26",0,"-0,26",Не достиг лимита,FALSE
+Александр Иващенко,Yevgeniy Permyakov,USD,USD,0,"0,12",0,"0,12",Не достиг лимита,FALSE
+Федоренко Евгений,Aizere Nureken,USD,USD,"2,99","78,28",0,"135,18",Не достиг лимита,FALSE
+Воскобойникова Евгения,Yevgeniy Permyakov,USD,USD,"9,86",0,0,"187,28",Создастся Инвойс,FALSE
+Taras Tkachuk,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,01","83,51",0,"84,31",Не достиг лимита,FALSE
+Кантер Кристина,Yevgeniy Permyakov,USD,USD,"0,04","40,54",0,"41,25",Не достиг лимита,FALSE
+Товстик Вадим,Aizhan Zhussupova,USD,USD,0,"63,61",0,"63,61",Не достиг лимита,FALSE
+Лепешкин Андрей,Yevgeniy Permyakov,USD,USD,"1,07","97,44",0,"117,84",Не достиг лимита,FALSE
+Maksym Khomenko,Akzhan Abdullina,USD,Payoneer to Payoneer {UAE},0,"109,25",0,"109,25",Не достиг лимита,FALSE
+Якубенко Игорь,Yevgeniy Permyakov,USD,USD,"3,09","59,5",0,"118,27",Не достиг лимита,FALSE
+ФОП Слободняк Руслан,Sanzhar Maidan,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Османова Вера,Aizhan Zhussupova,USD,USD,0,"54,81",0,"54,81",Не достиг лимита,FALSE
+Прохорцов Дмитрий Владимирович,Yevgeniy Permyakov,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Войновский Виталий Алькевич,Sanzhar Maidan,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Андрей Щипский,Sanzhar Maidan,USD,USD,0,"0,12",0,"0,12",Не достиг лимита,FALSE
+OLEH ANDRONIK,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,02","126,17",0,"127,8",Не достиг лимита,FALSE
+Хабрат Сергей,Yevgeniy Permyakov,USD,USD,"0,03","81,59",0,"82,18",Не достиг лимита,FALSE
+Мазур Руслан,Aizhan Zhussupova,USD,USD,0,"91,38",0,"91,38",Не достиг лимита,FALSE
+Oleksandr Pataman,Yevgeniy Permyakov,USD,USD,"0,5","77,08",0,"86,58",Не достиг лимита,FALSE
+Oleh Kushnir,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"76,17",0,"76,2",Не достиг лимита,FALSE
+Serhii Hetman,Asiya Kilybayeva,USD,Payoneer to Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Vadim Sukhyi,Daniil Reznikov,USD,SWIFT from ADIB {UAE},15,0,0,"30762,4",Создастся Инвойс,FALSE
+Антон Рошко,Anastasia Bulgakova,USD,USD,"52,78",0,0,"1002,8",Создастся Инвойс,FALSE
+ФОП Петров Александр,Anastasia Bulgakova,USD,Payoneer to Payoneer {UAE},"3,01","149,15",0,"147,1",Создастся Инвойс,FALSE
+Лысогор Дмитрий / IRYNA LYSOHOR,Daniil Reznikov,USD,USD,"96,76",0,0,"1838,37",Создастся Инвойс,FALSE
+Dmytro Mysnyk,Aizere Nureken,USD,Local from Payset {UAE},0,0,0,"356,98",Создастся Инвойс,FALSE
+Vladyslav Myslinskyi,Anastasia Bulgakova,USD,Payoneer to Payoneer {UAE},"0,01",0,0,"0,89",Не достиг лимита,FALSE
+Antonina Chaban,Sanzhar Maidan,USD,Payoneer to Payoneer {UAE},0,"71,02",0,"71,02",Не достиг лимита,FALSE
+Дмитрий Варламов,Aizere Nureken,USD,SWIFT from Payset {UAE},30,0,0,"925,85",Создастся Инвойс,FALSE
+IHOR PYSANYI,Aisultan Sultangaliyev,USD,SWIFT from ADIB {UAE},"41,5","806,67",0,"869,52",Создастся Инвойс,FALSE
+Andrey Tkachuk,Yevgeniy Permyakov,USD,USD,0,"0,48",0,"0,48",Не достиг лимита,FALSE
+Крышкевич Дмитрий,Yevgeniy Permyakov,USD,SWIFT from Payset {UAE},0,0,0,0,Не достиг лимита,FALSE
+Юрий Билявец,Aizere Nureken,USD,Payoneer to Payoneer {UAE},"8,57",0,0,"526,91",Создастся Инвойс,FALSE
+Volodymyr Yarmak,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"70,46",0,"70,46",Не достиг лимита,FALSE
+Mukasieiev Vitalii,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"1,22",0,"1,22",Не достиг лимита,FALSE
+Denys Oleksiienko,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"25,76",0,"25,76",Не достиг лимита,FALSE
+Mikulin Sergii,Yevgeniy Permyakov,USD,USD,"1,43","46,96",0,"74,11",Не достиг лимита,FALSE
+Дмитрий Серков,Yevgeniy Permyakov,USD,USD,0,"33,01",0,"33,01",Не достиг лимита,FALSE
+Иван Ракша,Daniil Reznikov,USD,USD,"9,87","116,48",0,"304,05",Создастся Инвойс,FALSE
+Шимченко Игорь,Daniil Reznikov,USD,Payoneer to Payoneer {UAE},"4,03","240,16",0,"339,22",Создастся Инвойс,FALSE
+Yaroslav Zhyhan,Aizere Nureken,USD,USD,"15,13",0,0,"287,51",Создастся Инвойс,FALSE
+Eugene Izotoff,Yevgeniy Permyakov,USD,USD,"4,34",0,0,"82,45",Не достиг лимита,FALSE
+Diachyshyn Iryna,Sanzhar Maidan,USD,Нет,0,"57,06",0,"57,06",Не достиг лимита,FALSE
+Rudnev Aleksii,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"1,05",0,"1,05",Не достиг лимита,FALSE
+Denisenko Tatiana,Sanzhar Maidan,USD,Нет,0,"24,56",0,"24,56",Не достиг лимита,FALSE
+Klimianok Mikalai,Yevgeniy Permyakov,USD,USD,"3,29","54,64",0,"117,1",Не достиг лимита,FALSE
+Klimenko Dmitro,Amir Askar,USD,Нет,0,"0,24",0,"0,24",Не достиг лимита,FALSE
+Kovalenko Tetiana,Yevgeniy Permyakov,USD,USD,0,"11,87",0,"11,87",Не достиг лимита,FALSE
+Komov Roman,Daniil Reznikov,USD,Payoneer to Payoneer {UAE},"0,28","30,34",0,"57,65",Не достиг лимита,FALSE
+Kon Elena,Aizere Nureken,USD,Нет,0,"0,04",0,"0,05",Не достиг лимита,FALSE
+Krivonosov Dmytro,Yevgeniy Permyakov,USD,USD,0,"40,94",0,"40,94",Не достиг лимита,FALSE
+Krokhmaliuk Maksym,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,04","60,48",0,"64,2",Не достиг лимита,FALSE
+Polyanskyi Ivan,Anastasia Bulgakova,USD,Payoneer to Payoneer {UAE},"0,38","104,8",0,"142,37",Не достиг лимита,FALSE
+test_client,admin,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+test_baha,admin,USD,SWIFT from ADIB {UAE},0,0,0,0,Не достиг лимита,FALSE
+Daniil Shevchenko,Yevgeniy Permyakov,USD,USD,"1,84","146,26",0,"181,25",Создастся Инвойс,FALSE
+KABANETS SERGEY,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"75,63",0,"75,63",Не достиг лимита,FALSE
+ФОП Алексей Зимин,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,01","76,66",0,"77,81",Не достиг лимита,FALSE
+Lesia Ivanytska,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"0,24",0,"0,24",Не достиг лимита,FALSE
+Deniss Sirokovs,Anastasia Bulgakova,USD,USD,"13,28",0,0,"252,31",Создастся Инвойс,FALSE
+Yuliia Solomakha (Юлия Сандеш),Yevgeniy Permyakov,USD,USD,"0,21","4,72",0,"8,79",Не достиг лимита,FALSE
+Рудь Андрей Юрьевич,Yevgeniy Permyakov,USD,USD,"8,6",0,0,"163,48",Создастся Инвойс,FALSE
+Oleg Kovtun,Daniil Reznikov,USD,Payoneer to Payoneer {UAE},"5,5",0,0,"244,64",Создастся Инвойс,FALSE
+Oleksandr Viktorov,Yevgeniy Permyakov,USD,USD,"0,07","0,75",0,2,Не достиг лимита,FALSE
+Vladyslav Sokolov,Akzhan Abdullina,USD,Payoneer to Payoneer {UAE},0,"123,03",0,"123,03",Не достиг лимита,FALSE
+Yuriy Kutsenko,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"3,01","152,38",0,"150,45",Создастся Инвойс,FALSE
+Мулярчук Юрий,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,2","115,61",0,"135,3",Не достиг лимита,FALSE
+ALEKSANDR JAKHNO,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,12","117,14",0,"128,99",Не достиг лимита,FALSE
+Evgeny Bogdanov,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,04","15,8",0,"19,86",Не достиг лимита,FALSE
+Yevgen Sydorovskyi,Yevgeniy Permyakov,USD,USD,"0,02","28,79",0,"29,26",Не достиг лимита,FALSE
+Первухина Елена Николаевна,Aizhan Zhussupova,USD,Payoneer to Payoneer {UAE},0,"64,61",0,"64,61",Не достиг лимита,FALSE
+Shyh Ihor,Aizere Nureken,USD,Payoneer to Payoneer {UAE},"0,01","71,09",0,"71,79",Не достиг лимита,FALSE
+Светлана Муртазина,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"27,65",0,"27,65",Не достиг лимита,FALSE
+Цвигун Валерий Анатольевич,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"12,01",0,"12,01",Не достиг лимита,FALSE
+Pavlo Kovalchuk,Yevgeniy Permyakov,USD,USD,"1,49","80,5",0,"108,89",Не достиг лимита,FALSE
+IRYNA POLIANYTSIA (Ирина Мишина),Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"33,84",0,"33,84",Не достиг лимита,FALSE
+Карпенко Татьяна Юрьевна,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"139,33",0,"139,67",Не достиг лимита,FALSE
+Ахадов Халиг Ахадович,Aisultan Sultangaliyev,USD,USD,"7,44",0,0,"141,3",Не достиг лимита,FALSE
+Виктор Титов,Daniil Reznikov,USD,Нет,0,"230,36",0,"230,36",Не достиг лимита,FALSE
+Лиана Шкуратова,Anastasia Bulgakova,USD,Payoneer to Payoneer {UAE},0,"29,82",0,"29,82",Не достиг лимита,FALSE
+Pykhtin Oleksandr,Sanzhar Maidan,USD,Payoneer to Payoneer {UAE},0,"1,02",0,"1,02",Не достиг лимита,FALSE
+Белый Алексей,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"33,59",0,"33,59",Не достиг лимита,FALSE
+Oleksandr Herasymenko,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"46,47",0,"46,47",Не достиг лимита,FALSE
+Третьяк Максим,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"41,17",0,"41,17",Не достиг лимита,FALSE
+Морозов Василий,Daniil Reznikov,USD,Payoneer to Payoneer {UAE},0,"140,49",0,"140,49",Не достиг лимита,FALSE
+Чаплай Александр,Aizhan Zhussupova,USD,Payoneer to Payoneer {UAE},0,"15,98",0,"15,98",Не достиг лимита,FALSE
+Aleksandr Buran,Yevgeniy Permyakov,USD,USD,0,"62,95",0,"62,95",Не достиг лимита,FALSE
+Сергей Гаврюсев,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"56,28",0,"56,47",Не достиг лимита,FALSE
+Ефименко Вадим Викторович,Sanzhar Maidan,USD,Payoneer to Payoneer {UAE},0,"38,72",0,"38,72",Не достиг лимита,FALSE
+Скорик Сергей Николаевич,Yevgeniy Permyakov,USD,USD,"0,04","24,9",0,"25,69",Не достиг лимита,FALSE
+OKSANA CHUBENKO,Daniil Reznikov,USD,Payoneer to Payoneer {UAE},0,"86,43",0,"86,43",Не достиг лимита,FALSE
+Николай Медведев,Sanzhar Maidan,USD,USD,0,"9,63",0,"9,63",Не достиг лимита,FALSE
+Насобков Иван,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"38,51",0,"38,68",Не достиг лимита,FALSE
+Колеса,admin,USD,Нет,0,"221,56",0,"221,56",Не достиг лимита,FALSE
+Сергей Хаврел,Akzhan Abdullina,USD,USD,0,"0,43",0,"0,43",Не достиг лимита,FALSE
+Лешков Алексей Николаевич,Akzhan Abdullina,USD,USD,0,"53,42",0,"53,42",Не достиг лимита,FALSE
+Olha Bozhko,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"15,68",0,"15,77",Не достиг лимита,FALSE
+Олег Т36,Yevgeniy Permyakov,USD,USD,0,"107,61",0,"107,61",Не достиг лимита,FALSE
+Волосатова Мария Александровна,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"138,23",0,"138,5",Не достиг лимита,FALSE
+Даниленко Александр Александрович,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"11,32",0,"11,62",Не достиг лимита,FALSE
+Васильцов Анатолий Викторович (KSENIIA RYBALCHENKO),Yevgeniy Permyakov,USD,USD,"0,57","92,23",0,"103,1",Не достиг лимита,FALSE
+Fininity ou,Asiya Kilybayeva,USD,SWIFT from Payoneer {UAE},0,"51,33",0,"51,33",Не достиг лимита,FALSE
+Марков Денис,Anastasia Bulgakova,USD,USD,"9,61",0,0,"182,68",Создастся Инвойс,FALSE
+Sviatoslav Novak,Akzhan Abdullina,USD,USD,0,"62,29",0,"62,29",Не достиг лимита,FALSE
+"""DAY.AZ"" LLC",Daniil Reznikov,USD,SWIFT from ADIB {UAE},"41,5","319,42",0,"555,85",Создастся Инвойс,FALSE
+Roman Biletskyi,Anastasia Bulgakova,USD,USD,"118,74",0,0,"2256,1",Создастся Инвойс,FALSE
+Elena Gis,Aizhan Zhussupova,USD,Payoneer to Payoneer {UAE},0,"64,38",0,"64,38",Не достиг лимита,FALSE
+Ievgen Miroshnykov,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,02","16,05",0,"17,85",Не достиг лимита,FALSE
+Andrej Serhyenko,Yevgeniy Permyakov,USD,USD,"0,64","49,86",0,"62,03",Не достиг лимита,FALSE
+Pavel Karpenko,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"3,09","262,7",0,"268,14",Создастся Инвойс,FALSE
+Pavel Sanagurskij,Saniya Berzhanova,USD,Payoneer to Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Stanislav Iudin,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"0,62",0,"0,62",Не достиг лимита,FALSE
+Oleh Skryp,Akzhan Abdullina,USD,Payoneer to Payoneer {UAE},0,"17,91",0,"17,91",Не достиг лимита,FALSE
+Valentyn Minin,Aizhan Zhussupova,USD,Payoneer to Payoneer {UAE},0,"10,25",0,"10,25",Не достиг лимита,FALSE
+Yuliia Ivaniuk,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"3,02","157,45",0,"156,74",Создастся Инвойс,FALSE
+Aleksandr Tcelikov,Akzhan Abdullina,USD,Payoneer to Payoneer {UAE},0,"30,34",0,"30,34",Не достиг лимита,FALSE
+Dren Vladimir,Akzhan Abdullina,USD,Payoneer to Payoneer {UAE},0,"72,18",0,"72,18",Не достиг лимита,FALSE
+Liydmila Yushnik,Daniil Reznikov,USD,SWIFT from Payset {UAE},0,"29,3",0,"29,39",Не достиг лимита,FALSE
+Nykyta Sakhnenko,Akzhan Abdullina,USD,Payoneer to Payoneer {UAE},0,"15,69",0,"15,69",Не достиг лимита,FALSE
+Elena Selivanova,Amir Askar,USD,Payoneer to Payoneer {UAE},0,"90,31",0,"90,31",Не достиг лимита,FALSE
+Mykhailo Gonchar,Daniil Reznikov,USD,Payoneer to Payoneer {UAE},0,"68,76",0,"68,76",Не достиг лимита,FALSE
+ZUYEV MIKHAIL,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,61",0,0,"60,26",Не достиг лимита,FALSE
+Maksym Nechai,Yevgeniy Permyakov,USD,USD,"0,75","83,69",0,"98,02",Не достиг лимита,FALSE
+Oleksandr Danylyuk,Akzhan Abdullina,USD,Payoneer to Payoneer {UAE},0,"0,46",0,"0,46",Не достиг лимита,FALSE
+Veronika Kniazok,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,02","134,92",0,"136,58",Не достиг лимита,FALSE
+Serhii Vyshnevskyi,Anastasia Bulgakova,USD,Payoneer to Payoneer {UAE},"8,76",0,0,"538,7",Создастся Инвойс,FALSE
+OLEKSANDR FEDORIV,Aizhan Zhussupova,USD,Payoneer to Payoneer {UAE},0,"2,05",0,"2,05",Не достиг лимита,FALSE
+Mykola Zdanovych,Sanzhar Maidan,USD,Payoneer to Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Andrii Malynovskyi,Daniil Reznikov,USD,Payoneer to Payoneer {UAE},0,"41,65",0,"41,65",Не достиг лимита,FALSE
+Valeriy Voloshyn,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"87,98",0,"87,98",Не достиг лимита,FALSE
+Kuchma Svetlana,Yevgeniy Permyakov,USD,USD,0,"3,37",0,"3,37",Не достиг лимита,FALSE
+TheAdsby Advertising Software Consulting LTD,Aisultan Sultangaliyev,USD,SWIFT from WIO {UAE},"21,3",0,0,"46365,92",Создастся Инвойс,FALSE
+Muradov Ilkin Vaqif Oglu,Daniil Reznikov,USD,SWIFT from ADIB {UAE},0,"215,37",0,"245,3",Не достиг лимита,FALSE
+"Information Agency ""SAS"" (sia.az) MMC",Daniil Reznikov,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Резницкий Дмитрий,Aizere Nureken,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+ИП Бузина Ирина Феликсовна,Yevgeniy Permyakov,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+ИП Архипов Алексей Петрович,Aisultan Sultangaliyev,USD,USD,"9,62",0,0,"182,85",Создастся Инвойс,FALSE
+Иванов Александр,Yevgeniy Permyakov,USD,USD,"0,01","7,38",0,"7,58",Не достиг лимита,FALSE
+Oleg Kaminskij,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"2,9",0,"2,9",Не достиг лимита,FALSE
+Yaroslav Sochka,Yevgeniy Permyakov,USD,USD,0,"112,36",0,"112,98",Не достиг лимита,FALSE
+Ivan Kazakov,Anastasia Bulgakova,USD,Payoneer to Payoneer {UAE},"6,47",0,0,"340,59",Создастся Инвойс,FALSE
+Anton Pipich,Aizhan Zhussupova,USD,Payoneer to Payoneer {UAE},0,"0,02",0,"0,02",Не достиг лимита,FALSE
+Trend AIA LLC,Daniil Reznikov,USD,SWIFT from ADIB {UAE},0,"225,33",0,"225,33",Не достиг лимита,FALSE
+UBI MEDIA FZE LLC / Delux Team,Yevgeniy Permyakov,USD,SWIFT from Airwallex {SG},0,"135,43",0,"135,43",Не достиг лимита,FALSE
+Aldan Nagashybek,Yevgeniy Permyakov,USD,SWIFT from Revolut {SG},0,"99,21",0,"99,21",Не достиг лимита,FALSE
+Mazlov Nikita,Yevgeniy Permyakov,USD,USD,0,"34,27",0,"34,27",Не достиг лимита,FALSE
+Datki.net,Akzhan Abdullina,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+GOROKHOV KOSTYANTYN,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,16",0,0,"16,06",Не достиг лимита,FALSE
+Patrakov Dmitro,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,02","127,82",0,"129,99",Не достиг лимита,FALSE
+Sergey Rachinskiy,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"3,36","122,2",0,"155,33",Создастся Инвойс,FALSE
+Mashrab,Yevgeniy Permyakov,USD,SWIFT from Payoneer {UAE},0,"19,83",0,"19,83",Не достиг лимита,FALSE
+Yolana SERHIIENKO,Daniil Reznikov,USD,USD,"106,27",0,0,"2019,17",Создастся Инвойс,FALSE
+Oleksandr Hordiienko,Daniil Reznikov,USD,Local from Payset {UAE},0,"67,8",0,"67,8",Не достиг лимита,FALSE
+Oleksandr Shalukhin,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"145,35",0,"145,35",Не достиг лимита,FALSE
+Yevhenii Chekanovskyi,Aizhan Zhussupova,USD,Payoneer to Payoneer {UAE},0,"91,65",0,"91,65",Не достиг лимита,FALSE
+Yevhenii Denysiuk,Saniya Berzhanova,USD,Payoneer to Payoneer {UAE},0,"4,75",0,"4,75",Не достиг лимита,FALSE
+Oleh Hospodarets,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"3,04","183,48",0,"184,9",Создастся Инвойс,FALSE
+RUDYK STEPAN,Daniil Reznikov,USD,USD,"2,2",0,0,"41,71",Не достиг лимита,FALSE
+Oksana Vinichuk,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Tetjana Nikulina,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,01","112,05",0,"112,65",Не достиг лимита,FALSE
+Bulavin Alexandr,Yevgeniy Permyakov,USD,USD,"0,29",0,0,"5,52",Не достиг лимита,FALSE
+Andros Evgeniy,Amir Askar,USD,USD,0,"67,05",0,"67,05",Не достиг лимита,FALSE
+Yaroslav Molchan,Yevgeniy Permyakov,USD,Нет,0,"45,98",0,"46,04",Не достиг лимита,FALSE
+Sholtoyany Svetlana,Sanzhar Maidan,USD,Нет,0,"16,73",0,"16,73",Не достиг лимита,FALSE
+Тарас Усатый,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"2,43",0,"2,51",Не достиг лимита,FALSE
+Юрий Литвинов,Yevgeniy Permyakov,USD,Local from Payset {UAE},0,"25,65",0,"25,65",Не достиг лимита,FALSE
+Konstantynov Sergiy,Yevgeniy Permyakov,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Куаныш,Daniil Reznikov,USD,Нет,0,"33,24",0,"33,24",Не достиг лимита,FALSE
+Viacheslav Bohdanov,Yevgeniy Permyakov,USD,Нет,0,"11,54",0,"11,54",Не достиг лимита,FALSE
+Gaiduk Alexandr,Yevgeniy Permyakov,USD,USD,"0,09","61,82",0,"63,49",Не достиг лимита,FALSE
+Yaroslav Zin,Akzhan Abdullina,USD,Payoneer to Payoneer {UAE},0,"108,73",0,"108,73",Не достиг лимита,FALSE
+Вячеслав Пшеничный,Yevgeniy Permyakov,USD,Нет,0,"29,11",0,"29,18",Не достиг лимита,FALSE
+Hopka Ruslana,Sanzhar Maidan,USD,Payoneer to Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Денис Лесной,Yevgeniy Permyakov,USD,Нет,0,"19,08",0,"19,08",Не достиг лимита,FALSE
+Dmytro Sokil,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"1,15",0,0,"118,53",Не достиг лимита,FALSE
+Vitaliy Razumeichik,Yevgeniy Permyakov,USD,Нет,0,"32,1",0,"32,1",Не достиг лимита,FALSE
+Zabrodskyi Serhii,Sanzhar Maidan,USD,Payoneer to Payoneer {UAE},0,"50,7",0,"50,7",Не достиг лимита,FALSE
+Zatsepina Alvina,Sanzhar Maidan,USD,Нет,0,"118,68",0,"118,68",Не достиг лимита,FALSE
+Богдан Шахматов,Daniil Reznikov,USD,Нет,0,"23,78",0,"23,78",Не достиг лимита,FALSE
+Syrotenko Andrii,Yevgeniy Permyakov,USD,SWIFT from WIO {UAE},0,0,0,0,Не достиг лимита,FALSE
+Guz Oleksii,Yevgeniy Permyakov,USD,USD,0,"86,53",0,"86,53",Не достиг лимита,FALSE
+Kozhenevskyi Roman,Yevgeniy Permyakov,USD,Нет,"1,47","265,66",0,"293,5",Не достиг лимита,FALSE
+Usubov Aqil,Asiya Kilybayeva,USD,SWIFT from Airwallex {SG},0,0,0,0,Не достиг лимита,FALSE
+Sheshin Vitalii,Yevgeniy Permyakov,USD,USD,0,"30,1",0,"30,1",Не достиг лимита,FALSE
+Usubov Azar,Asiya Kilybayeva,USD,SWIFT from Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Lenskyi Maksym,Aizere Nureken,USD,USD,"28,43",0,0,"540,21",Создастся Инвойс,FALSE
+Nikolaenkova Hanna,Yevgeniy Permyakov,USD,USD,0,"1,14",0,"1,14",Не достиг лимита,FALSE
+Petryuchenko Ilya,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},3,"150,07",0,"147,07",Создастся Инвойс,FALSE
+Priimak Vyacheslav,Aizere Nureken,USD,Нет,0,"32,68",0,"32,68",Не достиг лимита,FALSE
+Sukharieva Svitlana,Sanzhar Maidan,USD,Нет,0,"117,19",0,"117,19",Не достиг лимита,FALSE
+Skakovskyi Andrii,Aizhan Zhussupova,USD,Нет,0,"154,38",0,"154,38",Не достиг лимита,FALSE
+Mariia Olena Zhupnyk,Akzhan Abdullina,USD,Payoneer to Payoneer {UAE},0,"30,1",0,"30,1",Не достиг лимита,FALSE
+Sergey Kolnogorov,Aizhan Zhussupova,USD,Payoneer to Payoneer {UAE},0,95,0,95,Не достиг лимита,FALSE
+Kostiantyn Safonov,Yevgeniy Permyakov,USD,Local from Payset {UAE},0,"89,35",0,"92,84",Не достиг лимита,FALSE
+Anton Myronenko,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"83,63",0,"83,64",Не достиг лимита,FALSE
+JULIJA KOZACHENKO,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"84,72",0,"84,72",Не достиг лимита,FALSE
+TARAS KALIUZHNYI,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,05","112,01",0,"117,13",Не достиг лимита,FALSE
+Oleksandr Maksymeniuk,Aisultan Sultangaliyev,USD,SWIFT from WIO {UAE},"21,3",0,0,"1938,13",Создастся Инвойс,FALSE
+Konstantin Astakhov,Daniil Reznikov,USD,USD,"75,66",0,0,"1437,61",Создастся Инвойс,FALSE
+Viktor Makarytskyy,Daniil Reznikov,USD,USD,"16,94",0,0,"321,93",Создастся Инвойс,FALSE
+YURI BATRAKOV,Saniya Berzhanova,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Serhii Brezhniev,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"4,76","95,2",0,"266,72",Создастся Инвойс,FALSE
+Nataliia Keba,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"3,02","154,48",0,"153,74",Создастся Инвойс,FALSE
+Dmitry Batracenko,Akzhan Abdullina,USD,Payoneer to Payoneer {UAE},0,"9,91",0,"9,91",Не достиг лимита,FALSE
+Stepan Hrytchuk,Sanzhar Maidan,USD,Payoneer to Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+HAMIDULLAYEV FAKHRULLA,Yevgeniy Permyakov,USD,SWIFT from ADIB {UAE},0,"28,71",0,"28,71",Не достиг лимита,FALSE
+Armen Ambarian,Daniil Reznikov,USD,SWIFT from Payoneer {UAE},0,"51,25",0,"51,25",Не достиг лимита,FALSE
+Bohdan Hryhoriev,Daniil Reznikov,USD,USD,0,"2,19",0,"2,19",Не достиг лимита,FALSE
+Eduard Tredit,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"38,93",0,"38,93",Не достиг лимита,FALSE
+Anastasiia Safonova,Akzhan Abdullina,USD,SWIFT from Revolut {SG},0,"13,62",0,"13,62",Не достиг лимита,FALSE
+Vahan Alaverdyan,Sanzhar Maidan,USD,Нет,0,"28,49",0,"28,49",Не достиг лимита,FALSE
+Владимир Борблик,Sanzhar Maidan,USD,Нет,0,"2,33",0,"2,33",Не достиг лимита,FALSE
+Ruslan Bayramov,Daniil Reznikov,USD,Нет,0,"50,43",0,"50,43",Не достиг лимита,FALSE
+Derkach Olha,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"32,35",0,"32,35",Не достиг лимита,FALSE
+Hasanagha Mammadov,Daniil Reznikov,USD,SWIFT from ADIB {UAE},"41,5","588,6",0,"1003,63",Создастся Инвойс,FALSE
+Artur Harutyunyan,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"14,3",0,"14,3",Не достиг лимита,FALSE
+Iuliia Chaikova,Aizhan Zhussupova,USD,SWIFT from Payoneer {UAE},0,"32,49",0,"32,49",Не достиг лимита,FALSE
+Lukianenko Olena,Yevgeniy Permyakov,USD,Нет,0,"60,87",0,"60,87",Не достиг лимита,FALSE
+Aleksandr Sambur,Yevgeniy Permyakov,USD,USD,0,"95,87",0,"96,87",Не достиг лимита,FALSE
+Andrej Chumak,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,18","23,86",0,"41,6",Не достиг лимита,FALSE
+Игорь Сергеев,Yevgeniy Permyakov,USD,Нет,0,"44,16",0,"44,2",Не достиг лимита,FALSE
+Galina Kriklivenko,Daniil Reznikov,USD,Payoneer to Payoneer {UAE},0,"16,1",0,"16,1",Не достиг лимита,FALSE
+Galyna Krynytsia,Anastasia Bulgakova,USD,USD,"60,49",0,0,"1149,26",Создастся Инвойс,FALSE
+Roman Pavlysh,Daniil Reznikov,USD,Payoneer to Payoneer {UAE},0,"677,44",0,"677,44",Создастся Инвойс,FALSE
+Yuri Bobrisch,Amir Askar,USD,Нет,0,"121,15",0,"121,15",Не достиг лимита,FALSE
+Vladislav Stolets,Amir Askar,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Muslim Lebedev,Daniil Reznikov,USD,Нет,0,"141,44",0,"141,44",Не достиг лимита,FALSE
+Khalatyan Zaruhi,Hakim Gainiuly,USD,SWIFT from Payoneer {UAE},0,"3,45",0,"3,45",Не достиг лимита,FALSE
+Viktoriia Kolomoiets,Yevgeniy Permyakov,USD,Нет,0,"95,61",0,"95,61",Не достиг лимита,FALSE
+Stanislav Cherniavskyi,Emil Ponomarev,USD,Payoneer to Payoneer {UAE},0,"95,6",0,"95,6",Не достиг лимита,FALSE
+Mkrtich Martirosyan,Hakim Gainiuly,USD,SWIFT from Payoneer {UAE},0,"-14,83",0,"-14,83",Не достиг лимита,FALSE
+Alina Kot,Aizere Nureken,USD,Local from Payset {UAE},0,"149,23",0,"300,13",Создастся Инвойс,FALSE
+Andrii Hrynchuk,Sanzhar Maidan,USD,Нет,0,"47,36",0,"47,36",Не достиг лимита,FALSE
+Юрий Рубан,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"1,63",0,"1,94",Не достиг лимита,FALSE
+Дмитрий Злобин,Yevgeniy Permyakov,USD,USD,0,"85,8",0,"85,8",Не достиг лимита,FALSE
+Avram Olena,Amir Askar,USD,Нет,0,"69,54",0,"69,54",Не достиг лимита,FALSE
+Sergei Chomov,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,01","99,18",0,"99,77",Не достиг лимита,FALSE
+ARTUR AKOPOV,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"47,89",0,"47,89",Не достиг лимита,FALSE
+Mykola Vilkov,Aizhan Zhussupova,USD,Payoneer to Payoneer {UAE},0,"1,05",0,"1,05",Не достиг лимита,FALSE
+Danylo Klymenko,Aizhan Zhussupova,USD,Payoneer to Payoneer {UAE},0,"75,21",0,"75,21",Не достиг лимита,FALSE
+Екатерина Костенко,Yevgeniy Permyakov,USD,USD,"0,05","82,31",0,"83,17",Не достиг лимита,FALSE
+Riabykin Iaroslav,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"1,44",0,0,"142,43",Не достиг лимита,FALSE
+Aleksey Orlov,Daniil Reznikov,USD,Payoneer to Payoneer {UAE},0,"25,69",0,"25,69",Не достиг лимита,FALSE
+Viktor Labutin,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"3,32",0,"3,32",Не достиг лимита,FALSE
+Господарчук Валентин,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"89,47",0,"89,63",Не достиг лимита,FALSE
+Aleksandr Berezovskyy,Yevgeniy Permyakov,USD,USD,0,"43,94",0,"43,94",Не достиг лимита,FALSE
+Yulia Konoplyanko,Yevgeniy Permyakov,USD,Нет,0,"96,71",0,"96,73",Не достиг лимита,FALSE
+Armen Adamyan,Akzhan Abdullina,USD,SWIFT from ADIB {UAE},0,0,0,0,Не достиг лимита,FALSE
+Iryna Nechvohlod,Sanzhar Maidan,USD,USD,0,"57,3",0,"57,3",Не достиг лимита,FALSE
+Denys Khvostiionok,Yevgeniy Permyakov,USD,USD,"2,46","105,71",0,"152,39",Создастся Инвойс,FALSE
+UIUTOV ANTON,Yevgeniy Permyakov,USD,USD,"5,1",0,0,"96,86",Не достиг лимита,FALSE
+Евгений Романенко,Yevgeniy Permyakov,USD,USD,0,"18,2",0,"18,23",Не достиг лимита,FALSE
+Андрей Чернышев,Sanzhar Maidan,USD,Нет,0,"115,32",0,"115,32",Не достиг лимита,FALSE
+Оксана Афонина,Sanzhar Maidan,USD,Payoneer to Payoneer {UAE},0,"17,41",0,"17,41",Не достиг лимита,FALSE
+Sergii Karlov,Sanzhar Maidan,USD,Payoneer to Payoneer {UAE},0,"0,46",0,"0,46",Не достиг лимита,FALSE
+Maryna Galchenko,Daniil Reznikov,USD,Payoneer to Payoneer {UAE},0,"134,58",0,"134,58",Не достиг лимита,FALSE
+Bozhedomova Yana,Yevgeniy Permyakov,USD,SWIFT from ADIB {UAE},0,"42,73",0,"43,54",Не достиг лимита,FALSE
+Виктор Гурин,Daniil Reznikov,USD,Payoneer to Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Vadym Kukharenko,Daniil Reznikov,USD,Payoneer to Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Netkor OU,Anastasia Bulgakova,USD,SWIFT from WIO {UAE},"21,3",0,0,"953,02",Создастся Инвойс,FALSE
+Vitalii Chepelivskyi,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"3,7","83,34",0,"150,12",Создастся Инвойс,FALSE
+Viktor Lysak,Yevgeniy Permyakov,USD,USD,0,"67,63",0,"77,88",Не достиг лимита,FALSE
+Petro Tahaiev,Yevgeniy Permyakov,USD,USD,"1,15","60,82",0,"82,74",Не достиг лимита,FALSE
+YEVHEN BEBKO,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"121,65",0,"121,71",Не достиг лимита,FALSE
+Tetiana Tahaieva,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"10,26",0,"10,26",Не достиг лимита,FALSE
+Oleksii Komarov,Sanzhar Maidan,USD,Нет,0,"100,36",0,"100,36",Не достиг лимита,FALSE
+Albina Alenchyk,Anastasia Bulgakova,USD,USD,"51,44",0,0,"977,27",Создастся Инвойс,FALSE
+Mykola Klishch,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"70,3",0,"70,69",Не достиг лимита,FALSE
+Nataliia Kharytonova,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"19,4",0,"19,4",Не достиг лимита,FALSE
+Denys Tymofyeyev,Yevgeniy Permyakov,USD,SWIFT from WIO {UAE},0,"12,86",0,"12,88",Не достиг лимита,FALSE
+Oleksandr Mospan,Daniil Reznikov,USD,Payoneer to Payoneer {UAE},0,"31,09",0,"31,09",Не достиг лимита,FALSE
+Valerii Moskalenko,Amir Askar,USD,Payoneer to Payoneer {UAE},0,"6,69",0,"6,69",Не достиг лимита,FALSE
+SERHIEIEV VITALII,Sanzhar Maidan,USD,USD,0,"29,93",0,"29,93",Не достиг лимита,FALSE
+Elizaveta Mospan,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"20,07",0,"20,1",Не достиг лимита,FALSE
+Kaidannyk Myroslav,Amir Askar,USD,Payoneer to Payoneer {UAE},0,"131,93",0,"131,93",Не достиг лимита,FALSE
+Pavlo Dudarenko,Daniil Reznikov,USD,Payoneer to Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Dmitriy Karpenko,Daniil Reznikov,USD,USD,"347,39",0,0,"6600,32",Создастся Инвойс,FALSE
+Antonina Begun,Sanzhar Maidan,USD,Payoneer to Payoneer {UAE},0,"0,75",0,"0,75",Не достиг лимита,FALSE
+PENZA IHOR,Yevgeniy Permyakov,USD,USD,"0,55","132,89",0,"143,29",Не достиг лимита,FALSE
+Aleksandr Knishov,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"0,21",0,"0,21",Не достиг лимита,FALSE
+Vadim Tambovtsev,Amir Askar,USD,Payoneer to Payoneer {UAE},0,"15,22",0,"15,22",Не достиг лимита,FALSE
+Volodymyr Lysyy,Yevgeniy Permyakov,USD,USD,"1,28","29,69",0,"54,11",Не достиг лимита,FALSE
+Andrii Goldun,Yevgeniy Permyakov,USD,Local from Payset {UAE},0,"107,22",0,"111,95",Не достиг лимита,FALSE
+Maksym Solomennyk,Daniil Reznikov,USD,USD,0,"2,04",0,"2,04",Не достиг лимита,FALSE
+Oksana Kardash,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Ihor Liaskovskyi,Daniil Reznikov,USD,Payoneer to Payoneer {UAE},0,"121,52",0,"121,52",Не достиг лимита,FALSE
+Andrey Myshin,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"3,46","140,67",0,"183,21",Создастся Инвойс,FALSE
+Pavel Riaskov,Aizhan Zhussupova,USD,Payoneer to Payoneer {UAE},0,"54,41",0,"54,41",Не достиг лимита,FALSE
+Halyna Muzychenko,Aizhan Zhussupova,USD,Payoneer to Payoneer {UAE},0,"88,56",0,"88,56",Не достиг лимита,FALSE
+KHRAPKO IVAN,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"23,52",0,"23,52",Не достиг лимита,FALSE
+Vladyslav Ovezov,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"0,02",0,"0,02",Не достиг лимита,FALSE
+Данила Чапля,Yevgeniy Permyakov,USD,USD,0,"57,63",0,"57,63",Не достиг лимита,FALSE
+Maryna Kosenko,Sanzhar Maidan,USD,Payoneer to Payoneer {UAE},0,"13,06",0,"13,06",Не достиг лимита,FALSE
+Nataliia Hontaryk,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,01","40,25",0,"41,1",Не достиг лимита,FALSE
+Andrey Yaroshenko,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,03","40,94",0,"43,95",Не достиг лимита,FALSE
+Ivan Chernousov,Akzhan Abdullina,USD,Payoneer to Payoneer {UAE},0,"16,74",0,"16,74",Не достиг лимита,FALSE
+Zaika Nazarij,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"3,01","152,31",0,"150,08",Создастся Инвойс,FALSE
+Artem Simonenko,Yevgeniy Permyakov,USD,USD,0,"3,63",0,"3,63",Не достиг лимита,FALSE
+Viktor Sorochenko,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,17","113,8",0,"130,67",Не достиг лимита,FALSE
+Irina Sventkovskaya,Akzhan Abdullina,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+TETEIANA BARANOVSKA,Sanzhar Maidan,USD,Payoneer to Payoneer {UAE},0,"30,86",0,"30,86",Не достиг лимита,FALSE
+Serhii Markovych,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"65,4",0,"65,4",Не достиг лимита,FALSE
+Igor Fritskyi,Daniil Reznikov,USD,Payoneer to Payoneer {UAE},0,"130,74",0,"130,74",Не достиг лимита,FALSE
+Artem Kravchenko,Sanzhar Maidan,USD,Payoneer to Payoneer {UAE},0,"40,25",0,"40,25",Не достиг лимита,FALSE
+Mykhailo Movchan,Sanzhar Maidan,USD,Payoneer to Payoneer {UAE},0,"40,66",0,"40,66",Не достиг лимита,FALSE
+Sergey Abramov,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"4,54",0,"4,54",Не достиг лимита,FALSE
+Ganna Kazakova,Amir Askar,USD,Payoneer to Payoneer {UAE},0,"5,81",0,"5,81",Не достиг лимита,FALSE
+Igor Iziuk,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"3,06","463,89",0,"467,12",Создастся Инвойс,FALSE
+Denis Lungul,Anastasia Bulgakova,USD,USD,"13,6",0,0,"258,32",Создастся Инвойс,FALSE
+Oleksii Nedilko,Yevgeniy Permyakov,USD,USD,"0,01","39,73",0,"39,9",Не достиг лимита,FALSE
+Illia Pihovych,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,01","135,96",0,"136,9",Не достиг лимита,FALSE
+SKACHKO EVHENYJ,Anastasia Bulgakova,USD,USD,"14,07",0,0,"267,34",Создастся Инвойс,FALSE
+Процайло Іван Володимирович / VASYL HASIAK,Daniil Reznikov,USD,Payoneer to Payoneer {UAE},0,"41,38",0,"41,38",Не достиг лимита,FALSE
+Kovalchuk Igor,Sanzhar Maidan,USD,Payoneer to Payoneer {UAE},0,"61,39",0,"61,39",Не достиг лимита,FALSE
+Vitalii Musulega,Sanzhar Maidan,USD,Payoneer to Payoneer {UAE},0,"136,68",0,"136,68",Не достиг лимита,FALSE
+Hambardzumyan Arsen,Hakim Gainiuly,USD,SWIFT from Payoneer {UAE},0,"17,08",0,"17,08",Не достиг лимита,FALSE
+Sabina Kurmayeva Ramisovna,Yevgeniy Permyakov,USD,SWIFT from ADIB {UAE},0,"126,48",0,"128,43",Не достиг лимита,FALSE
+Yaroslav Makar,Aizhan Zhussupova,USD,Payoneer to Payoneer {UAE},0,"20,45",0,"20,45",Не достиг лимита,FALSE
+Vladimir Dzhugan,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,02","2,33",0,"4,34",Не достиг лимита,FALSE
+Ivan Kushnir,Yevgeniy Permyakov,USD,Нет,0,"720,53","-16,49","737,11",Неправильные платежные данные или договор,FALSE
+NIKITIN VOLODYMYR,Akzhan Abdullina,USD,Payoneer to Payoneer {UAE},0,"26,93",0,"26,93",Не достиг лимита,FALSE
+SHABELNIK SVETLANA,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,4","80,31",0,"120,12",Не достиг лимита,FALSE
+Oleksandr Kvasha,Yevgeniy Permyakov,USD,Local from Airwallex {SG},0,"100,68",0,"101,39",Не достиг лимита,FALSE
+ANDRII ZHERDIEV,Anastasia Bulgakova,USD,Payoneer to Payoneer {UAE},0,"0,45",0,"0,47",Не достиг лимита,FALSE
+Olena Konovalova,Sanzhar Maidan,USD,Payoneer to Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Mykola Bondar,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"117,92",0,"118,41",Не достиг лимита,FALSE
+Teymur Talishinskiy,Yevgeniy Permyakov,USD,Нет,0,"195,79",0,"197,17",Не достиг лимита,FALSE
+Mariam Vasilyan,Yevgeniy Permyakov,USD,SWIFT from ADIB {UAE},0,"98,17",0,"99,26",Не достиг лимита,FALSE
+Andrii Fihol,Anastasia Bulgakova,USD,USD,"339,32",0,0,"6447,1",Создастся Инвойс,FALSE
+Iryna Matei,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"59,64",0,"59,64",Не достиг лимита,FALSE
+Serhii Lazurenko,Anastasia Bulgakova,USD,USD,"276,44",0,0,"5252,32",Создастся Инвойс,FALSE
+Armen Aghajanyan,Daniil Reznikov,USD,SWIFT from ADIB {UAE},0,"215,51",0,"219,78",Не достиг лимита,FALSE
+Davit Tavadyan,Yevgeniy Permyakov,USD,SWIFT from ADIB {UAE},0,"429,89",0,"453,05",Не достиг лимита,FALSE
+yeniaraba.com.tr,Yevgeniy Permyakov,USD,Нет,0,"-802,73",0,"-802,72",Не достиг лимита,FALSE
+ИП Карен Манукян,Yevgeniy Permyakov,USD,USD,0,"13,44",0,"13,44",Не достиг лимита,FALSE
+Василий Сидоров,Hakim Gainiuly,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Хмелев Константин,Sanzhar Maidan,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Королёв Александр,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,06","94,49",0,"100,71",Не достиг лимита,FALSE
+Denys Potrekhalchev,Yevgeniy Permyakov,USD,Нет,0,"66,95",0,"66,95",Не достиг лимита,FALSE
+Zvirynskiy Ivan Petrovich,Amir Askar,USD,Нет,0,"68,87",0,"68,87",Не достиг лимита,FALSE
+Крикливенко Светлана Ивановна,Daniil Reznikov,USD,Нет,0,"45,01",0,"45,01",Не достиг лимита,FALSE
+Arsen Levonyan,Anastasia Bulgakova,USD,Payoneer to Payoneer {UAE},0,"0,06",0,"0,06",Не достиг лимита,FALSE
+Ивко Татьяна,Yevgeniy Permyakov,USD,USD,"0,01","166,4",0,"166,56",Неправильные платежные данные или договор,FALSE
+Денис Георгица,Yevgeniy Permyakov,USD,USD,0,"15,18",0,"15,19",Не достиг лимита,FALSE
+Резник Александр Владимирович,Amir Askar,USD,Нет,0,"91,07",0,"91,07",Не достиг лимита,FALSE
+Ушков Евгений Иванович,Yevgeniy Permyakov,USD,Нет,0,"57,42",0,"57,42",Не достиг лимита,FALSE
+Вадим Калашник,Arman Bidan,USD,Нет,0,"25,56",0,"25,56",Не достиг лимита,FALSE
+LUHOVETS TETIANA,Daniil Reznikov,USD,USD,"30,81",0,0,"585,39",Создастся Инвойс,FALSE
+ИП Эдгар Манукян,Yevgeniy Permyakov,USD,USD,0,"38,89",0,"38,89",Не достиг лимита,FALSE
+Yeltaeva Sholpan,Yevgeniy Permyakov,USD,SWIFT from Payoneer {UAE},0,"61,63",0,"61,63",Не достиг лимита,FALSE
+test_123,qwerty1234,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+giglink.uz,Yevgeniy Permyakov,USD,Нет,0,"3,23",0,"3,23",Не достиг лимита,FALSE
+Бурганова Елена,Daniil Reznikov,USD,Нет,0,"8,74",0,"8,74",Не достиг лимита,FALSE
+qazbrand.info,Sanzhar Maidan,USD,Нет,0,"8,92",0,"8,92",Не достиг лимита,FALSE
+baribar.kz,Yevgeniy Permyakov,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+kzmp3.kz,Sanzhar Maidan,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+sibnet.ru,Aizere Nureken,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+Puzyrevych Artem Valentynovych,Sanzhar Maidan,USD,Payoneer to Payoneer {UAE},0,"0,3",0,"0,3",Не достиг лимита,FALSE
+kapital.kz,Sanzhar Maidan,USD,Нет,0,"46,02",0,"46,02",Не достиг лимита,FALSE
+Арман,Yevgeniy Permyakov,USD,Нет,0,93,0,93,Не достиг лимита,FALSE
+bilim-all.kz,Daniil Reznikov,USD,SWIFT from ADIB {UAE},0,"0,01",0,"0,01",Не достиг лимита,FALSE
+muz.uz,Yevgeniy Permyakov,USD,Нет,0,"34,32",0,"34,32",Не достиг лимита,FALSE
+alau.kz,Sanzhar Maidan,USD,Нет,0,"5,44",0,"5,44",Не достиг лимита,FALSE
+kazlenta.kz,Yevgeniy Permyakov,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+martebe.kz,Yevgeniy Permyakov,USD,Нет,0,"60,49",0,"60,49",Не достиг лимита,FALSE
+zonakz.net,Amir Askar,USD,Нет,0,"10,73",0,"10,73",Не достиг лимита,FALSE
+Евгений Верхогляд,Yevgeniy Permyakov,USD,Local from Payset {UAE},0,"22,99",0,"22,99",Не достиг лимита,FALSE
+uz24.uz,Akzhan Abdullina,USD,Нет,0,"29,48",0,"29,48",Не достиг лимита,FALSE
+ТОО Effective Media Liason,Yevgeniy Permyakov,USD,Нет,0,"0,42",0,"0,43",Не достиг лимита,FALSE
+sazalem.com,Anastasia Bulgakova,USD,Нет,0,"3,5",0,"3,5",Не достиг лимита,FALSE
+Andrii Savchenko,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,01","75,39",0,"75,95",Не достиг лимита,FALSE
+Матей Юрий Густавович,Akzhan Abdullina,USD,Payoneer to Payoneer {UAE},0,"63,6",0,"63,6",Не достиг лимита,FALSE
+Хукаленко Александр,Saniya Berzhanova,USD,USD,0,"41,67",0,"41,67",Не достиг лимита,FALSE
+Немцова Анастасия,Yevgeniy Permyakov,USD,USD,0,"18,85",0,"18,85",Не достиг лимита,FALSE
+Mert Karci,Asiya Kilybayeva,USD,Нет,0,"26,99",0,"26,99",Не достиг лимита,FALSE
+Sevak Melikyan,Asiya Kilybayeva,USD,Нет,0,"27,33",0,"27,33",Не достиг лимита,FALSE
+Diakov Roman,Aizere Nureken,USD,USD,"11,04",0,0,"209,68",Создастся Инвойс,FALSE
+Kateryna Ananko,Asiya Kilybayeva,USD,Нет,0,"14,11",0,"14,11",Не достиг лимита,FALSE
+OLEG SAFONOV,Sanzhar Maidan,USD,Нет,0,"39,94",0,"39,94",Не достиг лимита,FALSE
+Maksim Derkach,Saniya Berzhanova,USD,USD,0,"9,21",0,"9,21",Не достиг лимита,FALSE
+Serhii Hnatiuk,Saniya Berzhanova,USD,Нет,0,"0,91",0,"0,91",Не достиг лимита,FALSE
+Nuri Demir,Saniya Berzhanova,USD,Нет,0,"0,49",0,"0,49",Не достиг лимита,FALSE
+Андрей Рудоманов,Asiya Kilybayeva,USD,Нет,0,"1,14",0,"1,14",Не достиг лимита,FALSE
+Евгений Литовка,Asiya Kilybayeva,USD,Нет,0,"0,4",0,"0,4",Не достиг лимита,FALSE
+Andrii Kalashnikov,Sanzhar Maidan,USD,Нет,0,"0,04",0,"0,04",Не достиг лимита,FALSE
+Sarbjit,Sanzhar Maidan,USD,SWIFT from Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Tarasenko Stanislav,Sanzhar Maidan,USD,Payoneer to Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Sanjeet,Hakim Gainiuly,USD,SWIFT from Payoneer {UAE},0,"-17,57",0,"-17,57",Не достиг лимита,FALSE
+Мостовой Валентин Владимирович,Daniil Reznikov,USD,Нет,0,"0,22",0,"0,22",Не достиг лимита,FALSE
+Людмила Ершова,Sanzhar Maidan,USD,Нет,0,"1,36",0,"1,36",Не достиг лимита,FALSE
+ust.kz,Yevgeniy Permyakov,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+Leonid Matiouchenok,Amir Askar,USD,Нет,0,"0,79",0,"0,79",Не достиг лимита,FALSE
+kun.uz,Yevgeniy Permyakov,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+esquire.kz,Sanzhar Maidan,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+Наталья Вербовая,Sanzhar Maidan,USD,Нет,0,"2,16",0,"2,16",Не достиг лимита,FALSE
+Нестерова Ольга Анатольевна,Yevgeniy Permyakov,USD,Нет,0,"0,39",0,"0,39",Не достиг лимита,FALSE
+daryn.online,Akzhan Abdullina,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+obozrenie.kz,Saniya Berzhanova,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+oinet.kz,Менеджер не указан,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+Юн Юрий,Sanzhar Maidan,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+Без Статистики,admin,USD,Нет,0,"-346,32",0,"37609,41",Неправильные платежные данные или договор,FALSE
+ИП Злыгостев Алексей Сергеевич,Saniya Berzhanova,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+ИП Холопов Александр Владимирович,Saniya Berzhanova,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+ИП Левентинов П.В.,Amir Askar,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+Ольга Жихарева-Павлович,Sanzhar Maidan,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+ТОО «Медиастарт 2012»,Daniil Reznikov,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+Vadim Matuschak,Amir Askar,USD,Нет,0,"21,48",0,"21,48",Не достиг лимита,FALSE
+ТОО GHz Production,Aizere Nureken,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Oleksii Zhovtiuk,Akzhan Abdullina,USD,Payoneer to Payoneer {UAE},0,"3,99",0,"3,99",Не достиг лимита,FALSE
+Roman Lipatov,Anastasia Bulgakova,USD,USD,"15,55",0,0,"295,48",Создастся Инвойс,FALSE
+Andrey Shvadronov,Менеджер не указан,USD,Нет,0,"51,55",0,"51,55",Не достиг лимита,FALSE
+Flagma,Yevgeniy Permyakov,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+sozdik.kz,Saniya Berzhanova,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+ИП Трошанов Павел Андреевич(ИП Исмагилов),Sanzhar Maidan,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+simka.kz,Amir Askar,USD,Нет,0,"0,12",0,"0,12",Не достиг лимита,FALSE
+Igor,Saniya Berzhanova,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+Калайда Андрей,Sanzhar Maidan,USD,USD,0,"115,43",0,"115,43",Не достиг лимита,FALSE
+"ТОО ""Рекламно-информационное агентство ""SemStar""",Saniya Berzhanova,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+ИП GTKZ,Aizhan Zhussupova,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+ФЛП Жушман А.Е.,Yevgeniy Permyakov,USD,Нет,0,"2,95",0,"2,95",Не достиг лимита,FALSE
+Kyrylchuk Bohdan,Aizere Nureken,USD,SWIFT from Payoneer {UAE},0,0,0,"0,05",Не достиг лимита,FALSE
+ТОО Толгау,Sanzhar Maidan,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+ООО Тура,Sanzhar Maidan,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+Абдикаримов Адилбек Мырзакаримович,Yevgeniy Permyakov,USD,SWIFT from ADIB {UAE},0,"33,31",0,"33,58",Не достиг лимита,FALSE
+androidoyun.club,Saniya Berzhanova,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+ИП Кожина Татьяна Евгеньевна,Saniya Berzhanova,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Ольга Михайловская,Yevgeniy Permyakov,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+almaty.tv,Aizere Nureken,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+ИП Караблина Елена Александровна,Saniya Berzhanova,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+ТОО Halyk Finservice,Yevgeniy Permyakov,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+Баймак Юрий,Sanzhar Maidan,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+Sergey Beloc,admin,USD,Нет,0,"12,23",0,"12,23",Не достиг лимита,FALSE
+Tarbie.kz,Saniya Berzhanova,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+Панченко Максим,Yevgeniy Permyakov,USD,USD,0,"53,19",0,"53,19",Не достиг лимита,FALSE
+EKREM BAYRAM,Saniya Berzhanova,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+nomad vpn,Yevgeniy Permyakov,USD,USD,"0,11","12,91",0,"15,08",Не достиг лимита,FALSE
+Vsevolod Ursov,Yevgeniy Permyakov,USD,Нет,0,"0,01",0,"0,01",Не достиг лимита,FALSE
+Mykola Lutsiuk,Anastasia Bulgakova,USD,USD,"293,78",0,0,"5581,76",Создастся Инвойс,FALSE
+Сергей Яровой,Yevgeniy Permyakov,USD,Нет,0,"157,57",0,"157,85",Не достиг лимита,FALSE
+Олександр Гаг,Daniil Reznikov,USD,Нет,0,"64,23",0,"64,23",Не достиг лимита,FALSE
+Dmytro Pshenychnyy,Daniil Reznikov,USD,Payoneer to Payoneer {UAE},0,"167,24",0,"167,24",Создастся Инвойс,FALSE
+uznews.uz,Sanzhar Maidan,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+Oleh Yablunovskyi,Yevgeniy Permyakov,USD,USD,"5,43","124,85",0,"227,94",Создастся Инвойс,FALSE
+Leadership Group Ltd,Yevgeniy Permyakov,USD,SWIFT from Payoneer {UAE},0,"78,82",0,"78,82",Не достиг лимита,FALSE
+Artur Petriv,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"91,75",0,"92,07",Не достиг лимита,FALSE
+InAlmaty.kz,Asiya Kilybayeva,KZT,SWIFT from KZ,0,0,0,0,Не достиг лимита,FALSE
+uzbaza.uz,Saniya Berzhanova,USD,USD,0,"6,34",0,"6,34",Не достиг лимита,FALSE
+Володьков Дмитрий,Yevgeniy Permyakov,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Khashimov Bakhtiyor Sobirjonovich,Emil Ponomarev,USD,SWIFT from Payoneer {UAE},0,"27,43",0,"27,43",Не достиг лимита,FALSE
+Bakhtiyor Khashimov,Asiya Kilybayeva,USD,SWIFT from Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Zakharenko Oleksandr USDT,Daniil Reznikov,USD,USD,"111,24",0,0,"2669,72",Создастся Инвойс,FALSE
+Season.guru,Yevgeniy Permyakov,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Dmitrii Denisenko,Emil Ponomarev,USD,SWIFT from Payoneer {UAE},0,"-4,92",0,"-4,92",Не достиг лимита,FALSE
+blueprint.ng,Emil Ponomarev,USD,USD,0,"5,24",0,"5,24",Не достиг лимита,FALSE
+Volodymyr Slavinskyi,Anastasia Bulgakova,USD,Payoneer to Payoneer {UAE},"6,94",0,0,"387,26",Создастся Инвойс,FALSE
+Olatunji Hezekiah Tunbi,Emil Ponomarev,USD,USD,0,"74,07",0,"74,07",Не достиг лимита,FALSE
+DWIJA LLC,Aizhan Zhussupova,USD,Local from Airwallex {SG},0,"102,26",0,"102,26",Не достиг лимита,FALSE
+NAVER Z CORPORATION,Asiya Kilybayeva,USD,SWIFT from WIO {UAE},0,0,0,0,Не достиг лимита,FALSE
+Ihor Serdiukov,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,07","99,94",0,"107,13",Не достиг лимита,FALSE
+Светлана Панченко,Amir Askar,USD,Payoneer to Payoneer {UAE},0,"40,18",0,"40,18",Не достиг лимита,FALSE
+Denys Shevchenko,Aizere Nureken,USD,SWIFT from Payset {UAE},30,0,0,"2609,17",Создастся Инвойс,FALSE
+Сафие Сакаллиоглу,Yevgeniy Permyakov,USD,SWIFT from Payoneer {UAE},0,"-12,04",0,"-12,04",Не достиг лимита,FALSE
+Денис Крамаренко,Yevgeniy Permyakov,USD,USD,"0,2","149,06",0,"152,92",Создастся Инвойс,FALSE
+ЄВДОКИМОВА ГАННА,Amir Askar,USD,Payoneer to Payoneer {UAE},0,"7,35",0,"7,35",Не достиг лимита,FALSE
+Олександр Молочан,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Muhammad Wasim Khan,Yevgeniy Permyakov,USD,USD,0,"-488,22",0,"-488,22",Не достиг лимита,FALSE
+Andrii Kalaida,Yevgeniy Permyakov,USD,USD,"1,92","68,48",0,"104,94",Не достиг лимита,FALSE
+Добрынина Анна Вячеславовна,Daniil Reznikov,USD,USD,0,"27,79",0,"27,79",Не достиг лимита,FALSE
+MACHAPP Software Ltd,Anastasia Bulgakova,USD,SWIFT from ADIB {UAE},"41,5",0,0,"10390,02",Создастся Инвойс,FALSE
+Сергей Баранов,Anastasia Bulgakova,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Гедражко Катерина Віталіївна,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,01","49,61",0,"50,55",Не достиг лимита,FALSE
+Рзаев Дмитрий,Sanzhar Maidan,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Hayk Babukhanyan,Yevgeniy Permyakov,USD,SWIFT from ADIB {UAE},0,"98,59",0,"101,36",Не достиг лимита,FALSE
+Чудик Дмитрий,Daniil Reznikov,USD,USD,0,"25,42",0,"25,42",Не достиг лимита,FALSE
+Sergey Kondur,Daniil Reznikov,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Usubov Elshan,Yevgeniy Permyakov,USD,USD,0,"14,72",0,"14,72",Не достиг лимита,FALSE
+Stanislav Takhtamyshev,Daniil Reznikov,USD,Payoneer to Payoneer {UAE},0,"0,31",0,"0,31",Не достиг лимита,FALSE
+Toprak Koc,Aizhan Zhussupova,USD,Нет,0,"12,53",0,"12,53",Не достиг лимита,FALSE
+Agayev Vuqar,Emil Ponomarev,USD,SWIFT from Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Anord Msigwa,Saniya Berzhanova,USD,SWIFT from Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Kostiantyn Nevzhynskyi,Saniya Berzhanova,USD,Payoneer to Payoneer {UAE},0,"9,26",0,"9,26",Не достиг лимита,FALSE
+Zakharchenko Denys,Daniil Reznikov,USD,Payoneer to Payoneer {UAE},0,"26,67",0,"26,67",Не достиг лимита,FALSE
+Muhammad Irshad,Daniil Reznikov,USD,SWIFT from Payoneer {UAE},0,"-1653,14",0,"-1653,14",Не достиг лимита,FALSE
+Adamyan Yelena Gagiki,Sanzhar Maidan,USD,SWIFT from Payoneer {UAE},0,"0,19",0,"0,19",Не достиг лимита,FALSE
+IE Fontan,Daniil Reznikov,USD,SWIFT from ADIB {UAE},0,"164,86",0,"303,68",Не достиг лимита,FALSE
+Supercent Inc,Aisultan Sultangaliyev,USD,SWIFT from WIO {UAE},0,0,0,"34823,6",Создастся Инвойс,FALSE
+Oleksandr Pugovkin,Daniil Reznikov,USD,SWIFT from Payset {UAE},30,0,0,"9936,94",Создастся Инвойс,FALSE
+Ruslan Kazakov,Sanzhar Maidan,USD,Payoneer to Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Vitaly Kovach,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"57,64",0,"57,64",Не достиг лимита,FALSE
+Larisa Ivanenko,Sanzhar Maidan,RUB,Payoneer to Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Андрей Федосеев,Emil Ponomarev,USD,USD,0,"10,68",0,"10,68",Не достиг лимита,FALSE
+Zamrii Yaroslav,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"3,27","141,39",0,"165,43",Создастся Инвойс,FALSE
+Ahmed Ali,Emil Ponomarev,USD,SWIFT from Payoneer {UAE},0,"-60,25",0,"-60,25",Не достиг лимита,FALSE
+Оленченко Николай Викторович,Yevgeniy Permyakov,USD,USD,"0,08","116,99",0,"118,55",Не достиг лимита,FALSE
+Anton Kyrylenko,Aisultan Sultangaliyev,USD,Payoneer to Payoneer {UAE},"15,29",0,0,"940,36",Создастся Инвойс,FALSE
+Viktoriia Lazurenko,Sanzhar Maidan,USD,Payoneer to Payoneer {UAE},0,"1,34",0,"1,34",Не достиг лимита,FALSE
+Yuliya Kolomiyets,Sanzhar Maidan,USD,USD,0,"0,25",0,"0,25",Не достиг лимита,FALSE
+Natalia Tkalia,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,26",0,0,"25,3",Не достиг лимита,FALSE
+Николаев Дмитрий,Sanzhar Maidan,USD,USD,0,"1,24",0,"1,24",Не достиг лимита,FALSE
+Denys Ryzhak,Amir Askar,USD,Payoneer to Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Валерий Костарев,Yevgeniy Permyakov,USD,USD,"1,24","135,49",0,"159,07",Создастся Инвойс,FALSE
+Mukhtar,Anastasia Bulgakova,USD,Нет,0,"3,28",0,"3,28",Не достиг лимита,FALSE
+Andri Setiawan,Emil Ponomarev,USD,SWIFT from Payoneer {UAE},0,-20,0,-20,Не достиг лимита,FALSE
+Андрей Максименко,Daniil Reznikov,USD,USD,0,"13,82",0,"13,82",Не достиг лимита,FALSE
+Atul Sachdeva,Anastasia Bulgakova,USD,SWIFT from WIO {UAE},"21,3",0,0,"7469,02",Создастся Инвойс,FALSE
+Руслан Слободянюк,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"3,05","147,8",0,"150,16",Создастся Инвойс,FALSE
+Иван Андреевич,Saniya Berzhanova,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Садриддин Кушматов,Asiya Kilybayeva,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Alina Ivkina,Daniil Reznikov,USD,USD,0,"122,46",0,"122,46",Не достиг лимита,FALSE
+Михаил Миронов,Asiya Kilybayeva,USD,Payoneer to Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Aliieva Yuliia,Sanzhar Maidan,USD,Payoneer to Payoneer {UAE},0,"0,06",0,"0,06",Не достиг лимита,FALSE
+Yevhenii Perevoznyk,Emil Ponomarev,USD,Payoneer to Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Andrieieva Yevheniia,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"22,86",0,"22,86",Не достиг лимита,FALSE
+Suleimanova Yuliia,Emil Ponomarev,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Eugene Churikoff,Yevgeniy Permyakov,USD,SWIFT from ADIB {UAE},0,"191,54",0,"191,54",Не достиг лимита,FALSE
+Fieofani Marharyta,Sanzhar Maidan,USD,Payoneer to Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Nataliia Pomohalova,Anastasia Bulgakova,USD,USD,"237,98",0,0,"4521,65",Создастся Инвойс,FALSE
+HADIYA PARVEEN,Hakim Gainiuly,USD,SWIFT from Payoneer {UAE},0,"9,54",0,"9,54",Не достиг лимита,FALSE
+Otsel Vitalii,Sanzhar Maidan,USD,Payoneer to Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Yurii Zvierkov,Amir Askar,USD,USD,0,"29,59",0,"29,59",Не достиг лимита,FALSE
+Emmanuil Mkrtchyan,Daniil Reznikov,USD,SWIFT from Payoneer {UAE},0,"28,87",0,"28,87",Не достиг лимита,FALSE
+Арам auto.am,Emil Ponomarev,USD,SWIFT from Payoneer {UAE},0,"-17,93",0,"-17,93",Не достиг лимита,FALSE
+Арам tert.am,Hakim Gainiuly,USD,SWIFT from Payoneer {UAE},0,"31,03",0,"31,03",Не достиг лимита,FALSE
+Аддахи Виссам,Amir Askar,USD,USD,0,"21,48",0,"21,48",Не достиг лимита,FALSE
+Федоров Андрей,Yevgeniy Permyakov,USD,USD,0,"0,41",0,"0,41",Не достиг лимита,FALSE
+Никитин Никита,Yevgeniy Permyakov,USD,USD,0,"0,15",0,"0,15",Не достиг лимита,FALSE
+Zhukov Anton,Sanzhar Maidan,USD,SWIFT from Payoneer {UAE},0,"8,79",0,"8,79",Не достиг лимита,FALSE
+abnews.ru,Yevgeniy Permyakov,USD,SWIFT from Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Safereactor,Yevgeniy Permyakov,USD,SWIFT from Payoneer {UAE},0,"0,78",0,"0,78",Не достиг лимита,FALSE
+Alexei Chabounine,Yevgeniy Permyakov,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Михаил Фасоля,Daniil Reznikov,USD,USD,0,"29,62",0,"29,62",Не достиг лимита,FALSE
+Андрей Шейкин,Yevgeniy Permyakov,USD,USD,"1,93","103,76",0,"140,37",Не достиг лимита,FALSE
+Khalabuzar Nikolay,Yevgeniy Permyakov,USD,SWIFT from Payoneer {UAE},0,"2,12",0,"2,12",Не достиг лимита,FALSE
+gorobzor.ru,Yevgeniy Permyakov,RUB,SWIFT from Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+MAKSYM VOITSEKHIVSKYI,Sanzhar Maidan,USD,Payoneer to Payoneer {UAE},0,"0,01",0,"0,01",Не достиг лимита,FALSE
+3mv.ru,Yevgeniy Permyakov,RUB,USD,0,"1138,21",0,"1138,21",Не достиг лимита,FALSE
+medum.ru,Emil Ponomarev,RUB,USD,0,0,0,0,Не достиг лимита,FALSE
+Paweł Włodarski,Daniil Reznikov,USD,SWIFT from WIO {UAE},0,0,0,"75,8",Не достиг лимита,FALSE
+Olena Shkurko,Amir Askar,USD,Local from Airwallex {SG},0,"12,7",0,"12,7",Не достиг лимита,FALSE
+Александр Иванов,Anastasia Bulgakova,USD,USD,"35,59",0,0,"773,06",Создастся Инвойс,FALSE
+kinogo,Emil Ponomarev,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Ben,Yevgeniy Permyakov,USD,USD,0,"0,03",0,"0,03",Не достиг лимита,FALSE
+Ruslan,Emil Ponomarev,USD,USD,0,"10,98",0,"10,98",Не достиг лимита,FALSE
+Yurii Hil,Daniil Reznikov,USD,Payoneer to Payoneer {UAE},0,"0,07",0,"0,07",Не достиг лимита,FALSE
+SHINIAEV BORIS,Aizere Nureken,USD,SWIFT from WIO {UAE},"21,3",0,0,"2832,54",Создастся Инвойс,FALSE
+Донжуп Доптан-оол,Yevgeniy Permyakov,USD,USD,0,"149,79",0,"149,79",Не достиг лимита,FALSE
+Anastasiia Korzh,Anastasia Bulgakova,USD,Payoneer to Payoneer {UAE},"7,09",0,0,"402,19",Создастся Инвойс,FALSE
+ТОО Neten,Aizere Nureken,USD,SWIFT from ADIB {UAE},"41,5",0,0,"14316,76",Создастся Инвойс,FALSE
+Камышников Никита,Aizere Nureken,USD,USD,"1,94","37,93",0,"74,85",Не достиг лимита,FALSE
+Olena Drobot,Daniil Reznikov,USD,Local from Payset {UAE},0,"80,72",0,"97,94",Не достиг лимита,FALSE
+Heinz Herzog,Anastasia Bulgakova,USD,SWIFT from WIO {UAE},"21,3",0,0,"2109,36",Создастся Инвойс,FALSE
+Павел Гордиенко,Hakim Gainiuly,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Енин Денис,Anastasia Bulgakova,USD,USD,0,"10,16",0,"10,16",Не достиг лимита,FALSE
+HACI OSMAN UCAR,Aisultan Sultangaliyev,USD,SWIFT from ADIB {UAE},"41,5",0,0,"1948,9",Создастся Инвойс,FALSE
+Igor Levurda,Yevgeniy Permyakov,USD,Local from Payset {UAE},0,"97,54",0,"188,45",Создастся Инвойс,FALSE
+Штейман Артём,Yevgeniy Permyakov,USD,USD,0,"96,94",0,"96,94",Не достиг лимита,FALSE
+Illia Suntsov,Anastasia Bulgakova,USD,USD,0,"1,36",0,"1,36",Не достиг лимита,FALSE
+Михаил animix.lol,Akzhan Abdullina,USD,USD,0,"53,81",0,"53,81",Не достиг лимита,FALSE
+BAKIYEV TIMUR SERVEROVICH,Asiya Kilybayeva,USD,SWIFT from Payoneer {UAE},0,"46,96",0,"46,96",Не достиг лимита,FALSE
+REDPIC GROUP Andrei Ivlev,Yevgeniy Permyakov,USD,SWIFT from Payoneer {UAE},0,"-17,42",0,"-17,42",Не достиг лимита,FALSE
+Vadim Sukhyi USDT,Daniil Reznikov,USD,USD,"1224,83",0,0,"23271,7",Создастся Инвойс,FALSE
+ФОП ГОРБАЧОВ Сергей USDT,Daniil Reznikov,USD,USD,"121,92",0,0,"2926,11",Создастся Инвойс,FALSE
+Peven Anna Nikolaevna,Hakim Gainiuly,USD,SWIFT from Payoneer {UAE},0,"3,18",0,"3,18",Не достиг лимита,FALSE
+Александр (lordfilmax.one),Yevgeniy Permyakov,USD,USD,0,"7,36",0,"7,36",Не достиг лимита,FALSE
+Интернет-Проекты KZ,Aizere Nureken,USD,SWIFT from ADIB {UAE},"41,5",0,0,"10126,26",Создастся Инвойс,FALSE
+playground.ru,Yevgeniy Permyakov,USD,USD,0,"24,37",0,"24,37",Не достиг лимита,FALSE
+Улугбек Умаров,Anastasia Bulgakova,USD,USD,0,"69,53",0,"69,53",Не достиг лимита,FALSE
+Репка Виталий,Hakim Gainiuly,USD,USD,0,"0,08",0,"0,08",Не достиг лимита,FALSE
+Yevdokim Bassyuk,Akzhan Abdullina,USD,SWIFT from Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Arysbay Dastan,Emil Ponomarev,USD,SWIFT from Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Bazilzhanov Sanzhar,Hakim Gainiuly,USD,USD,0,"-12,01",0,"-12,01",Не достиг лимита,FALSE
+Babenov Kanat,Yevgeniy Permyakov,USD,SWIFT from ADIB {UAE},0,"263,99",0,"289,37",Не достиг лимита,FALSE
+Zagirov Roman,Asiya Kilybayeva,USD,SWIFT from Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Руслан (идеи на миллион),Daniil Reznikov,USD,USD,0,"112,92",0,"112,92",Не достиг лимита,FALSE
+Askar Aituov,Amir Askar,USD,SWIFT from ADIB {UAE},0,0,0,0,Не достиг лимита,FALSE
+Арсений Нецветаев,Emil Ponomarev,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Толк,Emil Ponomarev,RUB,SWIFT from KZ,0,0,0,0,Не достиг лимита,FALSE
+Инна Лавицкая,Yevgeniy Permyakov,USD,Local from Payset {UAE},0,"232,1",0,"244,85",Создастся Инвойс,FALSE
+Dias Kariev,Asiya Kilybayeva,USD,USD,0,"6,32",0,"6,32",Не достиг лимита,FALSE
+Yerbol Kairov,Hakim Gainiuly,USD,SWIFT from Payoneer {UAE},0,"43,78",0,"43,78",Не достиг лимита,FALSE
+Игнат Борисов,Emil Ponomarev,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Жарков Владимир,Aizhan Zhussupova,USD,SWIFT from ADIB {UAE},0,"1,7",0,"1,7",Не достиг лимита,FALSE
+Джеймс Джостус Энора,Daniil Reznikov,USD,USD,0,"1,88",0,"1,88",Не достиг лимита,FALSE
+Nurdos Balabek,Hakim Gainiuly,KZT,SWIFT from Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Жандос Алим,Hakim Gainiuly,USD,USD,0,"13,82",0,"13,82",Не достиг лимита,FALSE
+Азамат Punch Kz,Emil Ponomarev,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+playhop.com,Asiya Kilybayeva,USD,Нет,0,"0,03",0,"0,03",Не достиг лимита,FALSE
+ИП Загребин Роман Львович,Aizhan Zhussupova,USD,USD,0,"85,5",0,"85,5",Не достиг лимита,FALSE
+Yerkebulan Kuanbay,Yevgeniy Permyakov,USD,USD,"0,53","72,21",0,"82,36",Не достиг лимита,FALSE
+Ruslan Bogota,Yevgeniy Permyakov,USD,USD,0,"38,48",0,"38,48",Не достиг лимита,FALSE
+Tala Games,Anastasia Bulgakova,USD,SWIFT from WIO {UAE},"21,3",0,0,"14630,11",Создастся Инвойс,FALSE
+Эдуард Гончаров,Amir Askar,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Flyads,Aizere Nureken,USD,SWIFT from ADIB {UAE},0,0,0,"25,27",Не достиг лимита,FALSE
+КРИСТИ ТРЭВЕЛ,Yevgeniy Permyakov,USD,SWIFT from Nurbank {UAE},0,"23,41",0,"24,62",Не достиг лимита,FALSE
+Andrii Tryshyn,Aizhan Zhussupova,USD,SWIFT from Payoneer {UAE},0,-15,0,-15,Не достиг лимита,FALSE
+TDS HB,admin,USD,Нет,0,"439,24",0,"445,89",Не достиг лимита,FALSE
+Шеремет Сергей Ильич,Amir Askar,USD,USD,0,"5,47",0,"5,47",Не достиг лимита,FALSE
+Vadim Sukhyi ACH,Asiya Kilybayeva,EUR,SWIFT from ADIB {UAE},0,0,0,0,Не достиг лимита,FALSE
+TheAdsby Advertising Software Consulting,Asiya Kilybayeva,USD,SWIFT from Revolut {SG},0,0,0,0,Не достиг лимита,FALSE
+adplay,Yevgeniy Permyakov,USD,USD,0,"143,5",0,"143,79",Не достиг лимита,FALSE
+v5.vost.pw,Aisultan Sultangaliyev,USD,USD,0,"90,81",0,"90,81",Не достиг лимита,FALSE
+BYRIL,admin,USD,SWIFT from Nurbank {SG},0,"104,38",0,"104,83",Не достиг лимита,FALSE
+Максим Пляскин,Yevgeniy Permyakov,USD,USD,0,"14,36",0,"14,36",Не достиг лимита,FALSE
+Сергей politnavigator.net,Anastasia Bulgakova,USD,USD,"61,26",0,0,"1163,97",Создастся Инвойс,FALSE
+cenotavr.ru Денис,Daniil Reznikov,USD,USD,"4,5",0,0,"85,54",Не достиг лимита,FALSE
+bobsoccer.ru,Aizhan Zhussupova,USD,USD,0,"-1,7",0,"-1,7",Не достиг лимита,FALSE
+zvukipro.com,Yevgeniy Permyakov,USD,USD,0,"1,87",0,"1,87",Не достиг лимита,FALSE
+Челидзе Ирина Игоревна,Yevgeniy Permyakov,USD,USD,0,"4,51",0,"4,51",Не достиг лимита,FALSE
+Загреба Юлия Олеговна,Yevgeniy Permyakov,USD,USD,"0,14","7,69",0,"10,28",Не достиг лимита,FALSE
+Эдуард Terraria-game.com,Yevgeniy Permyakov,USD,USD,0,"13,59",0,"13,59",Не достиг лимита,FALSE
+radiostorage.net,Daniil Reznikov,USD,USD,"3,69","54,15",0,"124,24",Не достиг лимита,FALSE
+Петрушенко Николай Станиславович,Yevgeniy Permyakov,USD,USD,0,"3,61",0,"3,61",Не достиг лимита,FALSE
+Евгений Мусий,Yevgeniy Permyakov,USD,USD,"2,05","71,55",0,"110,42",Не достиг лимита,FALSE
+Aleksei Scripnic,Aizhan Zhussupova,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Anton wow-armory.ru,Yevgeniy Permyakov,USD,USD,0,"0,01",0,"0,01",Не достиг лимита,FALSE
+mychords.net,Yevgeniy Permyakov,USD,USD,"0,47","124,11",0,"133,07",Не достиг лимита,FALSE
+Dulskyi Artem,Akzhan Abdullina,USD,USD,0,"11,38",0,"11,38",Не достиг лимита,FALSE
+Антон Пальчиков,Yevgeniy Permyakov,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+RevIQ,Yevgeniy Permyakov,USD,SWIFT from WIO {UAE},0,"10,87",0,"10,87",Не достиг лимита,FALSE
+Артем Фоменко,Aisultan Sultangaliyev,USD,SWIFT from WIO {UAE},"21,3",0,0,"4476,42",Создастся Инвойс,FALSE
+Felix flightera.net,Daniil Reznikov,USD,Local from Payset {UAE},0,"58,77",0,"72,19",Не достиг лимита,FALSE
+YSO Corp,Daniil Reznikov,USD,SWIFT from WIO {UAE},"21,3",0,0,"6516,62",Создастся Инвойс,FALSE
+Anton Shilkov,Aisultan Sultangaliyev,USD,USD,"14,11",0,0,"268,16",Создастся Инвойс,FALSE
+politnavigator.net Bonus,Aizhan Zhussupova,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Виталий Вячеславович,Yevgeniy Permyakov,USD,USD,"0,02","110,87",0,"111,28",Не достиг лимита,FALSE
+Челидзе Богдан Юрьевич,Aizhan Zhussupova,USD,USD,0,"59,24",0,"59,24",Не достиг лимита,FALSE
+samsungmagazine.eu,Yevgeniy Permyakov,USD,SWIFT from WIO {UAE},0,"228,19",0,"276,09",Не достиг лимита,FALSE
+Roman Shishatskiy,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,14","105,03",0,"118,59",Не достиг лимита,FALSE
+ZAM Network,Daniil Reznikov,USD,Local from Payset {UAE},0,"2407,29",0,"10645,68",Создастся Инвойс,FALSE
+Евгений Веденин,Yevgeniy Permyakov,USD,USD,"2,1","147,55",0,"187,5",Создастся Инвойс,FALSE
+Александр srrb.ru,Yevgeniy Permyakov,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Цапенко ЮН,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},0,"3,89",0,"3,89",Не достиг лимита,FALSE
+Дмитрий Капитанец,Yevgeniy Permyakov,USD,Payoneer to Payoneer {UAE},"0,02","57,06",0,"59,46",Не достиг лимита,FALSE
+Raider.io,Daniil Reznikov,USD,SWIFT from WIO {UAE},0,"231,5",0,"351,33",Не достиг лимита,FALSE
+LordFilm,Aisultan Sultangaliyev,USD,USD,"10,97",0,0,"208,48",Создастся Инвойс,FALSE
+Adlook,Daniil Reznikov,USD,SWIFT from WIO {UAE},0,"100,02",0,"100,02",Не достиг лимита,FALSE
+Anton Zimin,Amir Askar,USD,USD,0,"17,05",0,"17,05",Не достиг лимита,FALSE
+anguis.su,Yevgeniy Permyakov,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Кирилл Баранов,Daniil Reznikov,USD,USD,0,"5,13",0,"5,13",Не достиг лимита,FALSE
+Ruslan Kamalov,Akzhan Abdullina,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+kinogo.ec,Aisultan Sultangaliyev,USD,USD,"361,56",0,0,"3444,32",Создастся Инвойс,FALSE
+Ivan Shipchin,Yevgeniy Permyakov,USD,USD,"11,17",0,0,"212,3",Создастся Инвойс,FALSE
+TDS VPAID,admin,USD,Нет,0,"469,44",0,"574,27",Неправильные платежные данные или договор,FALSE
+ООО Стеллио Софт,Aisultan Sultangaliyev,USD,SWIFT from BCC {UAE},54,"3222,68",0,"3432,53",Создастся Инвойс,FALSE
+Mult-fan.tv,Yevgeniy Permyakov,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Дмитрий Павлов,Aizere Nureken,USD,USD,"2,95","131,59",0,"187,72",Создастся Инвойс,FALSE
+I.M.A. SOFTWARE FUTURE SOLUTIONS LTD,Daniil Reznikov,USD,SWIFT from ADIB {UAE},0,"27,02",0,"28,25",Не достиг лимита,FALSE
+D.Dreams Games,Daniil Reznikov,USD,SWIFT from Payoneer {UAE},0,"284,18",0,"284,18",Не достиг лимита,FALSE
+Readli.net,Daniil Reznikov,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+SSMAS,Anastasia Bulgakova,USD,SWIFT from Payoneer {UAE},0,"113,22",0,"113,22",Не достиг лимита,FALSE
+Pavel anilibria,Yevgeniy Permyakov,USD,USD,"2,91","100,61",0,"155,87",Создастся Инвойс,FALSE
+Игорь Криница,Yevgeniy Permyakov,USD,USD,0,"80,22",0,"80,22",Не достиг лимита,FALSE
+Дмитрий pozdravok.com,Anastasia Bulgakova,USD,USD,"90,59",0,0,"1721,22",Создастся Инвойс,FALSE
+Mangaread.org,Daniil Reznikov,USD,USD,0,"7,65",0,"7,65",Не достиг лимита,FALSE
+Mars Sticker Maker,Daniil Reznikov,USD,USD,"13,16",0,0,"250,01",Создастся Инвойс,FALSE
+Halyna McCullough,Akzhan Abdullina,USD,Payoneer to Payoneer {UAE},0,"98,07",0,"98,07",Не достиг лимита,FALSE
+novelight.net,Aizhan Zhussupova,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Pavel Voldaev,Aizhan Zhussupova,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Vadim Rommel,Akzhan Abdullina,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Эверт Ростислав,Yevgeniy Permyakov,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Беляев Андрей,Aizhan Zhussupova,USD,USD,0,"0,54",0,"0,54",Не достиг лимита,FALSE
+Nikolay Ursulyak,Yevgeniy Permyakov,USD,USD,0,"30,19",0,"30,19",Не достиг лимита,FALSE
+Игорь pandia.ru,Akzhan Abdullina,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Андрей Филиппов,Akzhan Abdullina,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+Kinostream,Asiya Kilybayeva,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+UMG,Asiya Kilybayeva,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+adspector,Asiya Kilybayeva,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+Игорь litlib.net,Anastasia Bulgakova,USD,USD,"11,35",0,0,"215,59",Создастся Инвойс,FALSE
+Mediasniper,Aizere Nureken,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+Hung,Daniil Reznikov,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+PubPower,Daniil Reznikov,USD,SWIFT from WIO {UAE},0,0,0,0,Не достиг лимита,FALSE
+f1news.ru,Yevgeniy Permyakov,USD,SWIFT from WIO {UAE},0,"0,05",0,"0,05",Не достиг лимита,FALSE
+TEST111,Менеджер не указан,KZT,Local from Aspire {SG},0,0,0,0,Не достиг лимита,FALSE
+sourceforge.net,Yevgeniy Permyakov,USD,SWIFT from WIO {UAE},0,"281,37",0,"281,39",Не достиг лимита,FALSE
+test,admin,KZT,Нет,0,0,0,0,Не достиг лимита,FALSE
+testNew,admin,KZT,SWIFT from Airwallex {SG},0,0,0,0,Не достиг лимита,FALSE
+MGID,Daniil Reznikov,USD,SWIFT from WIO {UAE},0,"8518,7",0,"8518,7",Создастся Инвойс,FALSE
+Ольга Скрябина,Anastasia Bulgakova,USD,USD,"204,26",0,0,"4079,02",Создастся Инвойс,FALSE
+Алена Полищук,Anastasia Bulgakova,USD,USD,"12,51",0,0,"449,77",Создастся Инвойс,FALSE
+qrnews.kz,Yevgeniy Permyakov,KZT,SWIFT from KZ,0,0,0,0,Не достиг лимита,FALSE
+TTTT,Менеджер не указан,KZT,Payoneer to Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+DOUBLE JUMP,Aizhan Zhussupova,USD,SWIFT from WIO {UAE},0,0,0,0,Не достиг лимита,FALSE
+Юлия Белалова,Anastasia Bulgakova,USD,USD,"7,46",0,0,"141,67",Не достиг лимита,FALSE
+Богдан Giddizain,Yevgeniy Permyakov,USD,USD,"0,6","119,4",0,"130,73",Не достиг лимита,FALSE
+Liubov Holovko,Yevgeniy Permyakov,USD,USD,0,"0,62",0,"0,62",Не достиг лимита,FALSE
+Danylo Prokhorenko,Anastasia Bulgakova,USD,Payoneer to Payoneer {UAE},0,"32,37",0,"32,37",Не достиг лимита,FALSE
+Гульнара Гавриленко,Aizere Nureken,USD,USD,"0,44","40,69",0,"48,99",Не достиг лимита,FALSE
+Livesport s.r.o.,Daniil Reznikov,USD,SWIFT from WIO {UAE},0,"409,68",0,"409,68",Не достиг лимита,FALSE
+Anoshenko Alexei,Aisultan Sultangaliyev,USD,SWIFT from BCC {UAE},54,0,0,"46498,36",Создастся Инвойс,FALSE
+vita-life.fit,Yevgeniy Permyakov,USD,Нет,0,"0,01",0,"0,01",Не достиг лимита,FALSE
+Ruslan ranobes.net,Daniil Reznikov,USD,SWIFT from KZ,0,0,0,0,Не достиг лимита,FALSE
+Nerons Brother,Daniil Reznikov,USD,SWIFT from WIO {UAE},"21,3","2777,51",0,"2779,35",Создастся Инвойс,FALSE
+growth-hub.org,Asiya Kilybayeva,USD,Нет,0,"0,25",0,"0,25",Не достиг лимита,FALSE
+Ariadna turkrutv.net,Daniil Reznikov,USD,SWIFT from WIO {UAE},0,"10,55",0,"10,55",Не достиг лимита,FALSE
+Alex Ivanov,Yevgeniy Permyakov,USD,USD,0,"89,58",0,"89,58",Не достиг лимита,FALSE
+ADME (CY) LTD,Daniil Reznikov,USD,SWIFT from ADIB {UAE},"21,3",0,0,2575,Создастся Инвойс,FALSE
+KamiQR,Anastasia Bulgakova,KZT,SWIFT from KZ,0,"2199,24",0,"2199,24",Не достиг лимита,FALSE
+Asilbek vaqt.uz,Daniil Reznikov,KZT,SWIFT from ADIB {UAE},0,"27374,93",0,41149,Не достиг лимита,FALSE
+xabar.uz,Daniil Reznikov,USD,SWIFT from ADIB {UAE},0,"40,33",0,"40,33",Не достиг лимита,FALSE
+Zavgorodnev Dmitry,Yevgeniy Permyakov,USD,Нет,0,"5,74",0,"5,74",Не достиг лимита,FALSE
+Aomata,Akzhan Abdullina,USD,SWIFT from WIO {UAE},0,"478,93",0,"478,93",Не достиг лимита,FALSE
+daryo.uz,Aisultan Sultangaliyev,USD,SWIFT from ADIB {UAE},0,0,0,0,Не достиг лимита,FALSE
+Homedy,Aisultan Sultangaliyev,USD,SWIFT from WIO {UAE},0,"90,8",0,"115,82",Не достиг лимита,FALSE
+sports.uz,Daniil Reznikov,USD,SWIFT from ADIB {UAE},"41,5","357,85",0,"672,37",Создастся Инвойс,FALSE
+advanced-personality.com,Yevgeniy Permyakov,USD,SWIFT from WIO {UAE},0,"14,5",0,"15,73",Не достиг лимита,FALSE
+orginfo.uz,Aizere Nureken,USD,SWIFT from ADIB {UAE},"41,5",0,0,"1127,89",Создастся Инвойс,FALSE
+Mujeeb,Daniil Reznikov,USD,Payoneer to Payoneer {UAE},"5,05",0,0,"200,34",Создастся Инвойс,FALSE
+Dotabuff,Daniil Reznikov,USD,SWIFT from WIO {UAE},0,"164,19",0,"164,19",Не достиг лимита,FALSE
+Appintel Tech LLP,Anastasia Bulgakova,USD,USD,"878,93",0,0,"18092,8",Создастся Инвойс,FALSE
+Kateryna Demianushko,Yevgeniy Permyakov,USD,USD,"0,37","113,62",0,"120,58",Не достиг лимита,FALSE
+Data Nation Inc,Aisultan Sultangaliyev,USD,SWIFT from WIO {UAE},"21,3",0,0,"36414,18",Создастся Инвойс,FALSE
+Issabella Puchkova,Yevgeniy Permyakov,USD,USD,"1,59",0,0,"30,21",Не достиг лимита,FALSE
+Voodoo,Aisultan Sultangaliyev,USD,SWIFT from WIO {UAE},"21,44",0,0,"42384,53",Создастся Инвойс,FALSE
+Petrunin Aleksei,Anastasia Bulgakova,USD,USD,"23,18",0,0,"521,77",Создастся Инвойс,FALSE
+Dziadziushka Vadzim,Aisultan Sultangaliyev,USD,USD,"3,53",0,0,"67,03",Не достиг лимита,FALSE
+Alexey Sobolev,Anastasia Bulgakova,USD,USD,"250,76",0,0,"4764,42",Создастся Инвойс,FALSE
+Богдан Онуфрейчук,Daniil Reznikov,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Валерия Янко,Daniil Reznikov,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Артём Лущан,Daniil Reznikov,USD,USD,0,0,0,0,Не достиг лимита,FALSE
+Blitz,Daniil Reznikov,USD,SWIFT from WIO {UAE},0,0,0,0,Не достиг лимита,FALSE
+Alexandr Savin,Anastasia Bulgakova,USD,USD,"18,29",0,0,"347,47",Создастся Инвойс,FALSE
+MAMBETALIEV TEMIRLAN,Anastasia Bulgakova,USD,USD,"4,18",0,0,"79,37",Не достиг лимита,FALSE
+EVADAV,Daniil Reznikov,USD,SWIFT from ADIB {UAE},0,0,0,0,Не достиг лимита,FALSE
+Vita Pashkevych,Anastasia Bulgakova,USD,Payoneer to Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+Sergei Starosek,Anastasia Bulgakova,USD,USD,"94,34",0,0,"1792,46",Создастся Инвойс,FALSE
+Alina Soeva,Anastasia Bulgakova,USD,USD,"0,04",0,0,"0,73",Не достиг лимита,FALSE
+Pasha_TEST_123,Daniil Reznikov,RUB,SWIFT from ADIB {UAE},0,0,0,0,Не достиг лимита,FALSE
+romance-club.ru,Aizere Nureken,USD,USD,"37,48",0,0,"712,18",Создастся Инвойс,FALSE
+Serhii Lazurenko USDT,Anastasia Bulgakova,USD,USD,"22,61",0,0,"429,66",Создастся Инвойс,FALSE
+Marco Andreas Heller,Daniil Reznikov,USD,SWIFT from WIO {UAE},0,0,0,0,Не достиг лимита,FALSE
+Rowan Archer,Daniil Reznikov,USD,Payoneer to Payoneer {UAE},"13,14","146,28",0,"954,08",Создастся Инвойс,FALSE
+GBapps,Aisultan Sultangaliyev,USD,Payoneer to Payoneer {UAE},"0,61",0,0,"60,15",Не достиг лимита,FALSE
+Transphoto.org,Daniil Reznikov,USD,SWIFT from WIO {UAE},"21,3",0,0,"426,1",Не достиг лимита,FALSE
+Alex Mustafin,Daniil Reznikov,USD,SWIFT from KZ,0,0,0,0,Не достиг лимита,FALSE
+VPN House,Anastasia Bulgakova,USD,Local from Payset {UAE},0,0,0,"1506,43",Создастся Инвойс,FALSE
+test_ Pasha_2,qwerty1234,KZT,SWIFT from KZ,0,0,0,0,Не достиг лимита,FALSE
+test_pasha_2,Менеджер не указан,KZT,Payoneer to Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+schaken-mods.com,Aisultan Sultangaliyev,USD,SWIFT from WIO {UAE},0,0,0,0,Не достиг лимита,FALSE
+yaoipoisk.net,Aisultan Sultangaliyev,USD,SWIFT from Payoneer {UAE},0,0,0,0,Не достиг лимита,FALSE
+NIKITA KASIAKOU,Yevgeniy Permyakov,USD,SWIFT from BCC {UAE},0,0,0,0,Не достиг лимита,FALSE
+1plus1tv,Менеджер не указан,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+controllerstech.com,Менеджер не указан,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
+Petrunina Natalia,Daniil Reznikov,USD,USD,0,0,0,"0,04",Не достиг лимита,FALSE
+Uzdaily.uz,Менеджер не указан,USD,Нет,0,0,0,0,Не достиг лимита,FALSE
